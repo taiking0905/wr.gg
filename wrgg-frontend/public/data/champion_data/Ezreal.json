@@ -3,47 +3,6 @@
   "name_ja": "エズリアル",
   "patches": [
     {
-      "patch_name": "ワイルドリフト パッチノート 7.3a",
-      "updatetime": "2026/10/14",
-      "data": [
-        {
-          "lane": "ADC",
-          "rank": "Emerald",
-          "winrate": 48.8723,
-          "pickrate": 7.6568,
-          "banrate": 0.6589
-        },
-        {
-          "lane": "ADC",
-          "rank": "Diamond",
-          "winrate": 49.5375,
-          "pickrate": 7.7739,
-          "banrate": 0.2363
-        },
-        {
-          "lane": "ADC",
-          "rank": "Master",
-          "winrate": 49.54,
-          "pickrate": 7.6001,
-          "banrate": 0.1756
-        },
-        {
-          "lane": "ADC",
-          "rank": "Challenger",
-          "winrate": 48.329299999999996,
-          "pickrate": 7.2252,
-          "banrate": 0.0927
-        },
-        {
-          "lane": "ADC",
-          "rank": "Legendary_rank",
-          "winrate": 49.7365,
-          "pickrate": 7.6,
-          "banrate": 0.1976
-        }
-      ]
-    },
-    {
       "patch_name": "ワイルドリフト パッチノート 7.3b",
       "updatetime": "2026/10/28",
       "data": [
@@ -225,6 +184,47 @@
           "winrate": 48.1013,
           "pickrate": 1.0004000000000002,
           "banrate": 1.0805
+        }
+      ]
+    },
+    {
+      "patch_name": "ワイルドリフト パッチノート 7.3h",
+      "updatetime": "2026/12/11",
+      "data": [
+        {
+          "lane": "ADC",
+          "rank": "Emerald",
+          "winrate": 52.0934,
+          "pickrate": 11.387,
+          "banrate": 1.636
+        },
+        {
+          "lane": "ADC",
+          "rank": "Diamond",
+          "winrate": 52.0602,
+          "pickrate": 14.690900000000001,
+          "banrate": 1.1977
+        },
+        {
+          "lane": "ADC",
+          "rank": "Master",
+          "winrate": 52.1355,
+          "pickrate": 14.9315,
+          "banrate": 1.1688
+        },
+        {
+          "lane": "ADC",
+          "rank": "Challenger",
+          "winrate": 51.755799999999994,
+          "pickrate": 15.8581,
+          "banrate": 1.1662000000000001
+        },
+        {
+          "lane": "ADC",
+          "rank": "Legendary_rank",
+          "winrate": 52.44259999999999,
+          "pickrate": 20.335700000000003,
+          "banrate": 2.6708
         }
       ]
     }

@@ -3,54 +3,6 @@
   "name_ja": "セラフィーン",
   "patches": [
     {
-      "patch_name": "ワイルドリフト パッチノート 7.3a",
-      "updatetime": "2026/10/14",
-      "data": [
-        {
-          "lane": "SUP",
-          "rank": "Emerald",
-          "winrate": 49.6267,
-          "pickrate": 10.1046,
-          "banrate": 3.8536
-        },
-        {
-          "lane": "SUP",
-          "rank": "Diamond",
-          "winrate": 48.903999999999996,
-          "pickrate": 6.190799999999999,
-          "banrate": 1.0329
-        },
-        {
-          "lane": "SUP",
-          "rank": "Master",
-          "winrate": 48.2755,
-          "pickrate": 5.8244,
-          "banrate": 0.6464
-        },
-        {
-          "lane": "SUP",
-          "rank": "Challenger",
-          "winrate": 47.5066,
-          "pickrate": 4.8092999999999995,
-          "banrate": 0.18710000000000002
-        },
-        {
-          "lane": "SUP",
-          "rank": "Legendary_rank",
-          "winrate": 49.5561,
-          "pickrate": 6.0164,
-          "banrate": 0.1963
-        },
-        {
-          "lane": "MID",
-          "rank": "Emerald",
-          "winrate": 47.9904,
-          "pickrate": 1.0428,
-          "banrate": 3.8536
-        }
-      ]
-    },
-    {
       "patch_name": "ワイルドリフト パッチノート 7.3b",
       "updatetime": "2026/10/28",
       "data": [
@@ -239,6 +191,54 @@
           "winrate": 49.762,
           "pickrate": 6.6575,
           "banrate": 0.575
+        }
+      ]
+    },
+    {
+      "patch_name": "ワイルドリフト パッチノート 7.3h",
+      "updatetime": "2026/12/11",
+      "data": [
+        {
+          "lane": "MID",
+          "rank": "Emerald",
+          "winrate": 45.4088,
+          "pickrate": 1.3634,
+          "banrate": 5.952500000000001
+        },
+        {
+          "lane": "SUP",
+          "rank": "Emerald",
+          "winrate": 49.7257,
+          "pickrate": 13.439799999999998,
+          "banrate": 5.952500000000001
+        },
+        {
+          "lane": "SUP",
+          "rank": "Diamond",
+          "winrate": 48.7861,
+          "pickrate": 7.2559,
+          "banrate": 1.7984
+        },
+        {
+          "lane": "SUP",
+          "rank": "Master",
+          "winrate": 48.7303,
+          "pickrate": 6.9763,
+          "banrate": 1.4444000000000001
+        },
+        {
+          "lane": "SUP",
+          "rank": "Challenger",
+          "winrate": 48.560700000000004,
+          "pickrate": 6.2871,
+          "banrate": 0.62
+        },
+        {
+          "lane": "SUP",
+          "rank": "Legendary_rank",
+          "winrate": 49.2122,
+          "pickrate": 6.2538,
+          "banrate": 0.5193
         }
       ]
     }

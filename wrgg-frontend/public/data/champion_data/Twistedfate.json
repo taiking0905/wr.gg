@@ -3,47 +3,6 @@
   "name_ja": "ツイステッド・フェイト",
   "patches": [
     {
-      "patch_name": "ワイルドリフト パッチノート 7.3a",
-      "updatetime": "2026/10/14",
-      "data": [
-        {
-          "lane": "MID",
-          "rank": "Emerald",
-          "winrate": 50.260000000000005,
-          "pickrate": 4.0296,
-          "banrate": 0.43420000000000003
-        },
-        {
-          "lane": "MID",
-          "rank": "Diamond",
-          "winrate": 50.1507,
-          "pickrate": 5.3969000000000005,
-          "banrate": 0.6622
-        },
-        {
-          "lane": "MID",
-          "rank": "Master",
-          "winrate": 50.196600000000004,
-          "pickrate": 5.7292000000000005,
-          "banrate": 0.7612
-        },
-        {
-          "lane": "MID",
-          "rank": "Challenger",
-          "winrate": 50.3597,
-          "pickrate": 7.3339,
-          "banrate": 1.4901
-        },
-        {
-          "lane": "MID",
-          "rank": "Legendary_rank",
-          "winrate": 50.307500000000005,
-          "pickrate": 8.0339,
-          "banrate": 2.0028
-        }
-      ]
-    },
-    {
       "patch_name": "ワイルドリフト パッチノート 7.3b",
       "updatetime": "2026/10/28",
       "data": [
@@ -204,6 +163,47 @@
           "winrate": 48.783300000000004,
           "pickrate": 7.8142000000000005,
           "banrate": 2.2037
+        }
+      ]
+    },
+    {
+      "patch_name": "ワイルドリフト パッチノート 7.3h",
+      "updatetime": "2026/12/11",
+      "data": [
+        {
+          "lane": "MID",
+          "rank": "Emerald",
+          "winrate": 50.707100000000004,
+          "pickrate": 4.244400000000001,
+          "banrate": 0.5951
+        },
+        {
+          "lane": "MID",
+          "rank": "Diamond",
+          "winrate": 49.500899999999994,
+          "pickrate": 5.8604,
+          "banrate": 0.928
+        },
+        {
+          "lane": "MID",
+          "rank": "Master",
+          "winrate": 49.4762,
+          "pickrate": 5.937,
+          "banrate": 0.958
+        },
+        {
+          "lane": "MID",
+          "rank": "Challenger",
+          "winrate": 49.455799999999996,
+          "pickrate": 6.3955,
+          "banrate": 1.1908
+        },
+        {
+          "lane": "MID",
+          "rank": "Legendary_rank",
+          "winrate": 49.6375,
+          "pickrate": 8.1549,
+          "banrate": 2.4216
         }
       ]
     }

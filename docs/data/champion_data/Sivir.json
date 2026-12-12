@@ -3,47 +3,6 @@
   "name_ja": "シヴィア",
   "patches": [
     {
-      "patch_name": "ワイルドリフト パッチノート 7.3a",
-      "updatetime": "2026/10/14",
-      "data": [
-        {
-          "lane": "ADC",
-          "rank": "Emerald",
-          "winrate": 47.1986,
-          "pickrate": 3.4562000000000004,
-          "banrate": 0.166
-        },
-        {
-          "lane": "ADC",
-          "rank": "Diamond",
-          "winrate": 48.4527,
-          "pickrate": 3.3126999999999995,
-          "banrate": 0.0545
-        },
-        {
-          "lane": "ADC",
-          "rank": "Master",
-          "winrate": 48.4309,
-          "pickrate": 3.3335999999999997,
-          "banrate": 0.0443
-        },
-        {
-          "lane": "ADC",
-          "rank": "Challenger",
-          "winrate": 49.3315,
-          "pickrate": 3.4679,
-          "banrate": 0.0416
-        },
-        {
-          "lane": "ADC",
-          "rank": "Legendary_rank",
-          "winrate": 47.772999999999996,
-          "pickrate": 3.7171999999999996,
-          "banrate": 0.026699999999999998
-        }
-      ]
-    },
-    {
       "patch_name": "ワイルドリフト パッチノート 7.3b",
       "updatetime": "2026/10/28",
       "data": [
@@ -204,6 +163,47 @@
           "winrate": 51.288599999999995,
           "pickrate": 9.3546,
           "banrate": 0.2784
+        }
+      ]
+    },
+    {
+      "patch_name": "ワイルドリフト パッチノート 7.3h",
+      "updatetime": "2026/12/11",
+      "data": [
+        {
+          "lane": "ADC",
+          "rank": "Emerald",
+          "winrate": 51.647200000000005,
+          "pickrate": 4.9973,
+          "banrate": 0.3498
+        },
+        {
+          "lane": "ADC",
+          "rank": "Diamond",
+          "winrate": 51.7839,
+          "pickrate": 6.744699999999999,
+          "banrate": 0.24789999999999998
+        },
+        {
+          "lane": "ADC",
+          "rank": "Master",
+          "winrate": 51.7471,
+          "pickrate": 6.934500000000001,
+          "banrate": 0.2464
+        },
+        {
+          "lane": "ADC",
+          "rank": "Challenger",
+          "winrate": 51.487300000000005,
+          "pickrate": 7.647600000000001,
+          "banrate": 0.2704
+        },
+        {
+          "lane": "ADC",
+          "rank": "Legendary_rank",
+          "winrate": 51.4481,
+          "pickrate": 8.4853,
+          "banrate": 0.182
         }
       ]
     }

@@ -3,54 +3,6 @@
   "name_ja": "サイオン",
   "patches": [
     {
-      "patch_name": "ワイルドリフト パッチノート 7.3a",
-      "updatetime": "2026/10/14",
-      "data": [
-        {
-          "lane": "TOP",
-          "rank": "Emerald",
-          "winrate": 49.6257,
-          "pickrate": 1.5675999999999999,
-          "banrate": 0.46690000000000004
-        },
-        {
-          "lane": "TOP",
-          "rank": "Diamond",
-          "winrate": 49.0721,
-          "pickrate": 3.2488,
-          "banrate": 0.3938
-        },
-        {
-          "lane": "TOP",
-          "rank": "Master",
-          "winrate": 49.113600000000005,
-          "pickrate": 3.6064,
-          "banrate": 0.3594
-        },
-        {
-          "lane": "MID",
-          "rank": "Challenger",
-          "winrate": 42.4242,
-          "pickrate": 1.2227,
-          "banrate": 0.1853
-        },
-        {
-          "lane": "TOP",
-          "rank": "Challenger",
-          "winrate": 49.3602,
-          "pickrate": 5.8726,
-          "banrate": 0.49560000000000004
-        },
-        {
-          "lane": "TOP",
-          "rank": "Legendary_rank",
-          "winrate": 48.0471,
-          "pickrate": 8.614700000000001,
-          "banrate": 1.4005999999999998
-        }
-      ]
-    },
-    {
       "patch_name": "ワイルドリフト パッチノート 7.3b",
       "updatetime": "2026/10/28",
       "data": [
@@ -211,6 +163,47 @@
           "winrate": 51.7902,
           "pickrate": 2.7187,
           "banrate": 0.11770000000000001
+        }
+      ]
+    },
+    {
+      "patch_name": "ワイルドリフト パッチノート 7.3h",
+      "updatetime": "2026/12/11",
+      "data": [
+        {
+          "lane": "TOP",
+          "rank": "Emerald",
+          "winrate": 47.1281,
+          "pickrate": 1.1643999999999999,
+          "banrate": 0.3636
+        },
+        {
+          "lane": "TOP",
+          "rank": "Diamond",
+          "winrate": 48.6978,
+          "pickrate": 1.9296,
+          "banrate": 0.2732
+        },
+        {
+          "lane": "TOP",
+          "rank": "Master",
+          "winrate": 48.4987,
+          "pickrate": 1.9929,
+          "banrate": 0.26280000000000003
+        },
+        {
+          "lane": "TOP",
+          "rank": "Challenger",
+          "winrate": 48.2651,
+          "pickrate": 2.2708,
+          "banrate": 0.22360000000000002
+        },
+        {
+          "lane": "TOP",
+          "rank": "Legendary_rank",
+          "winrate": 49.221199999999996,
+          "pickrate": 2.6047000000000002,
+          "banrate": 0.20980000000000001
         }
       ]
     }

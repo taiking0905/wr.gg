@@ -3,33 +3,6 @@
   "name_ja": "バード",
   "patches": [
     {
-      "patch_name": "ワイルドリフト パッチノート 7.3a",
-      "updatetime": "2026/10/14",
-      "data": [
-        {
-          "lane": "SUP",
-          "rank": "Challenger",
-          "winrate": 49.0515,
-          "pickrate": 1.18,
-          "banrate": 0.12789999999999999
-        },
-        {
-          "lane": "SUP",
-          "rank": "Legendary_rank",
-          "winrate": 49.510799999999996,
-          "pickrate": 1.3646,
-          "banrate": 0.23370000000000002
-        },
-        {
-          "lane": "SUP",
-          "rank": "Emerald",
-          "winrate": 41.7468,
-          "pickrate": 1.0462,
-          "banrate": 0.4217
-        }
-      ]
-    },
-    {
       "patch_name": "ワイルドリフト パッチノート 7.3b",
       "updatetime": "2026/10/28",
       "data": [
@@ -92,6 +65,19 @@
           "winrate": 52.5765,
           "pickrate": 1.4057,
           "banrate": 0.2433
+        }
+      ]
+    },
+    {
+      "patch_name": "ワイルドリフト パッチノート 7.3h",
+      "updatetime": "2026/12/11",
+      "data": [
+        {
+          "lane": "SUP",
+          "rank": "Legendary_rank",
+          "winrate": 51.9366,
+          "pickrate": 1.3168,
+          "banrate": 0.233
         }
       ]
     }
