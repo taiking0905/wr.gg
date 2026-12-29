@@ -3,82 +3,6 @@
   "name_ja": "オーン",
   "patches": [
     {
-      "patch_name": "ワイルドリフト パッチノート 7.3b",
-      "updatetime": "2026/10/28",
-      "data": [
-        {
-          "lane": "TOP",
-          "rank": "Emerald",
-          "winrate": 50.73029999999999,
-          "pickrate": 1.2882,
-          "banrate": 0.7275
-        },
-        {
-          "lane": "SUP",
-          "rank": "Emerald",
-          "winrate": 49.274,
-          "pickrate": 1.2957,
-          "banrate": 0.7275
-        },
-        {
-          "lane": "TOP",
-          "rank": "Diamond",
-          "winrate": 51.2192,
-          "pickrate": 1.892,
-          "banrate": 0.20070000000000002
-        },
-        {
-          "lane": "SUP",
-          "rank": "Diamond",
-          "winrate": 49.703900000000004,
-          "pickrate": 1.2704,
-          "banrate": 0.20070000000000002
-        },
-        {
-          "lane": "TOP",
-          "rank": "Master",
-          "winrate": 50.915,
-          "pickrate": 2.0008999999999997,
-          "banrate": 0.1609
-        },
-        {
-          "lane": "SUP",
-          "rank": "Master",
-          "winrate": 49.816,
-          "pickrate": 1.2541,
-          "banrate": 0.1609
-        },
-        {
-          "lane": "TOP",
-          "rank": "Challenger",
-          "winrate": 51.1914,
-          "pickrate": 2.5701,
-          "banrate": 0.1275
-        },
-        {
-          "lane": "SUP",
-          "rank": "Challenger",
-          "winrate": 50.504099999999994,
-          "pickrate": 1.315,
-          "banrate": 0.1275
-        },
-        {
-          "lane": "TOP",
-          "rank": "Legendary_rank",
-          "winrate": 51.4217,
-          "pickrate": 2.329,
-          "banrate": 0.11130000000000001
-        },
-        {
-          "lane": "SUP",
-          "rank": "Legendary_rank",
-          "winrate": 51.193900000000006,
-          "pickrate": 2.4191000000000003,
-          "banrate": 0.11130000000000001
-        }
-      ]
-    },
-    {
       "patch_name": "ワイルドリフト パッチノート 7.3d",
       "updatetime": "2026/11/11",
       "data": [
@@ -379,6 +303,75 @@
           "winrate": 47.0149,
           "pickrate": 1.3583,
           "banrate": 0.8251
+        }
+      ]
+    },
+    {
+      "patch_name": "ワイルドリフト パッチノート 7.3i",
+      "updatetime": "2026/12/28",
+      "data": [
+        {
+          "lane": "SUP",
+          "rank": "Emerald",
+          "winrate": 50.0,
+          "pickrate": 1.065,
+          "banrate": 0.8985
+        },
+        {
+          "lane": "TOP",
+          "rank": "Diamond",
+          "winrate": 51.9393,
+          "pickrate": 1.6382,
+          "banrate": 0.2191
+        },
+        {
+          "lane": "SUP",
+          "rank": "Diamond",
+          "winrate": 52.8421,
+          "pickrate": 1.3991,
+          "banrate": 0.2191
+        },
+        {
+          "lane": "TOP",
+          "rank": "Master",
+          "winrate": 52.051700000000004,
+          "pickrate": 1.6877,
+          "banrate": 0.1906
+        },
+        {
+          "lane": "SUP",
+          "rank": "Master",
+          "winrate": 53.167699999999996,
+          "pickrate": 1.4098,
+          "banrate": 0.1906
+        },
+        {
+          "lane": "TOP",
+          "rank": "Challenger",
+          "winrate": 52.5257,
+          "pickrate": 1.8598,
+          "banrate": 0.13979999999999998
+        },
+        {
+          "lane": "SUP",
+          "rank": "Challenger",
+          "winrate": 52.7475,
+          "pickrate": 1.4089,
+          "banrate": 0.13979999999999998
+        },
+        {
+          "lane": "TOP",
+          "rank": "Legendary_rank",
+          "winrate": 47.018,
+          "pickrate": 1.7017999999999998,
+          "banrate": 0.11800000000000001
+        },
+        {
+          "lane": "SUP",
+          "rank": "Legendary_rank",
+          "winrate": 50.5201,
+          "pickrate": 2.6094,
+          "banrate": 0.11800000000000001
         }
       ]
     }

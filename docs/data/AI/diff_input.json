@@ -1,2334 +1,3242 @@
 {
-  "Leesin": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+  "Braum": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
-        "name_ja": "リー・シン",
+        "name_ja": "ブラウム",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 51.39320000000001,
+        "pickrate": 3.9846,
+        "banrate": 3.4335999999999998,
+        "win_diff": -2.497,
+        "pick_diff": -0.263,
+        "ban_diff": 0.121,
+        "score": 2.69,
+        "trend": "win↓ pick↓ ban↑"
+      }
+    ]
+  },
+  "Tryndamere": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "トリンダメア",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 47.9256,
+        "pickrate": 8.1769,
+        "banrate": 26.845799999999997,
+        "win_diff": -2.622,
+        "pick_diff": -1.625,
+        "ban_diff": -1.57,
+        "score": 4.22,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "トリンダメア",
+        "lane": "JG",
+        "rank": "Diamond",
+        "winrate": 46.6042,
+        "pickrate": 7.4994000000000005,
+        "banrate": 20.7776,
+        "win_diff": -2.498,
+        "pick_diff": -1.04,
+        "ban_diff": -1.025,
+        "score": 21.19,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "トリンダメア",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 46.4893,
+        "pickrate": 7.430200000000001,
+        "banrate": 20.1073,
+        "win_diff": -2.72,
+        "pick_diff": -0.976,
+        "ban_diff": -0.959,
+        "score": 29.51,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "トリンダメア",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 44.736399999999996,
+        "pickrate": 1.7875999999999999,
+        "banrate": 14.552000000000001,
+        "win_diff": -2.277,
+        "pick_diff": -0.215,
+        "ban_diff": -1.432,
+        "score": 9.3,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "トリンダメア",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 45.138400000000004,
+        "pickrate": 6.4444,
+        "banrate": 14.552000000000001,
+        "win_diff": -3.58,
+        "pick_diff": -0.898,
+        "ban_diff": -1.432,
+        "score": 14.23,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Twitch": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "トゥイッチ",
+        "lane": "JG",
+        "rank": "Diamond",
+        "winrate": 43.3024,
+        "pickrate": 1.3155000000000001,
+        "banrate": 2.2914,
+        "win_diff": -2.435,
+        "pick_diff": -0.036,
+        "ban_diff": -0.233,
+        "score": 15.42,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "トゥイッチ",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 42.9293,
+        "pickrate": 1.3555,
+        "banrate": 2.383,
+        "win_diff": -2.841,
+        "pick_diff": -0.042,
+        "ban_diff": -0.261,
+        "score": 23.94,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "トゥイッチ",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 41.9078,
+        "pickrate": 1.4529999999999998,
+        "banrate": 2.8760999999999997,
+        "win_diff": -3.528,
+        "pick_diff": -0.073,
+        "ban_diff": -0.419,
+        "score": 11.32,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Nunu": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ヌヌ＆ウィルンプ",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 57.5617,
+        "pickrate": 1.3323,
+        "banrate": 0.1563,
+        "win_diff": 5.402,
+        "pick_diff": 0.065,
+        "ban_diff": 0.051,
+        "score": 5.46,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ヌヌ＆ウィルンプ",
         "lane": "JG",
         "rank": "Legendary_rank",
-        "winrate": 50.3531,
-        "pickrate": 15.9145,
-        "banrate": 32.4173,
-        "win_diff": 0.287,
-        "pick_diff": -0.267,
-        "ban_diff": 3.665,
-        "score": 2.25,
+        "winrate": 56.3153,
+        "pickrate": 2.4855,
+        "banrate": 2.5633,
+        "win_diff": 2.589,
+        "pick_diff": -0.023,
+        "ban_diff": 0.124,
+        "score": 2.66,
         "trend": "win↑ pick↓ ban↑"
       }
     ]
   },
-  "Rumble": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+  "Sona": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
-        "name_ja": "ランブル",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 51.158300000000004,
-        "pickrate": 1.0749,
-        "banrate": 0.6391,
-        "win_diff": 3.559,
-        "pick_diff": -0.039,
-        "ban_diff": -0.024,
-        "score": 3.59,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ランブル",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 46.9431,
-        "pickrate": 1.6320000000000001,
-        "banrate": 0.24889999999999998,
-        "win_diff": -4.253,
-        "pick_diff": -0.024,
-        "ban_diff": 0.064,
-        "score": 4.3,
-        "trend": "win↓ pick↓ ban↑"
-      }
-    ]
-  },
-  "Kogmaw": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "コグ＝マウ",
-        "lane": "ADC",
-        "rank": "Emerald",
-        "winrate": 49.2857,
-        "pickrate": 1.4192,
-        "banrate": 0.32439999999999997,
-        "win_diff": -2.089,
-        "pick_diff": -0.193,
-        "ban_diff": 0.06,
-        "score": 2.22,
-        "trend": "win↓ pick↓ ban↑"
-      },
-      {
-        "name_ja": "コグ＝マウ",
-        "lane": "ADC",
-        "rank": "Legendary_rank",
-        "winrate": 48.107699999999994,
-        "pickrate": 1.5758999999999999,
-        "banrate": 0.05959999999999999,
-        "win_diff": -2.669,
-        "pick_diff": -0.245,
-        "ban_diff": -0.049,
-        "score": 2.82,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Vex": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ヴェックス",
-        "lane": "MID",
-        "rank": "Legendary_rank",
-        "winrate": 52.6066,
-        "pickrate": 1.936,
-        "banrate": 0.3532,
-        "win_diff": 3.288,
-        "pick_diff": 0.109,
-        "ban_diff": 0.031,
-        "score": 3.36,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Janna": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ジャンナ",
+        "name_ja": "ソナ",
         "lane": "SUP",
-        "rank": "Emerald",
-        "winrate": 50.216499999999996,
-        "pickrate": 1.405,
-        "banrate": 0.4541,
-        "win_diff": 3.122,
-        "pick_diff": 0.143,
-        "ban_diff": 0.006,
-        "score": 3.2,
+        "rank": "Diamond",
+        "winrate": 53.161,
+        "pickrate": 3.459,
+        "banrate": 0.2595,
+        "win_diff": 2.031,
+        "pick_diff": 0.388,
+        "ban_diff": 0.003,
+        "score": 13.36,
         "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ソナ",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 53.37220000000001,
+        "pickrate": 3.4936000000000003,
+        "banrate": 0.23609999999999998,
+        "win_diff": 2.163,
+        "pick_diff": 0.347,
+        "ban_diff": 0.001,
+        "score": 18.7,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ソナ",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 54.379200000000004,
+        "pickrate": 4.2642,
+        "banrate": 0.263,
+        "win_diff": 2.586,
+        "pick_diff": 0.413,
+        "ban_diff": -0.001,
+        "score": 8.38,
+        "trend": "win↑ pick↑ ban↓"
       }
     ]
   },
   "Hwei": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
         "name_ja": "フェイ",
-        "lane": "MID",
+        "lane": "SUP",
         "rank": "Emerald",
-        "winrate": 50.4467,
-        "pickrate": 3.8581,
-        "banrate": 6.1916,
-        "win_diff": -2.008,
-        "pick_diff": -1.371,
-        "ban_diff": -2.261,
-        "score": 3.82,
-        "trend": "win↓ pick↓ ban↓"
-      },
+        "winrate": 47.329,
+        "pickrate": 2.1938,
+        "banrate": 6.1044,
+        "win_diff": -2.058,
+        "pick_diff": 0.375,
+        "ban_diff": -0.087,
+        "score": 2.29,
+        "trend": "win↓ pick↑ ban↓"
+      }
+    ]
+  },
+  "Sylas": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
       {
-        "name_ja": "フェイ",
+        "name_ja": "サイラス",
         "lane": "MID",
         "rank": "Diamond",
-        "winrate": 52.7538,
-        "pickrate": 3.2761,
-        "banrate": 14.6558,
-        "win_diff": 0.65,
-        "pick_diff": -1.473,
-        "ban_diff": -5.818,
-        "score": 25.77,
-        "trend": "win↑ pick↓ ban↓"
+        "winrate": 49.7126,
+        "pickrate": 5.8439,
+        "banrate": 57.7013,
+        "win_diff": 2.089,
+        "pick_diff": -0.033,
+        "ban_diff": 0.613,
+        "score": 14.47,
+        "trend": "win↑ pick↓ ban↑"
       },
       {
-        "name_ja": "フェイ",
-        "lane": "SUP",
-        "rank": "Diamond",
-        "winrate": 52.1347,
-        "pickrate": 1.1631,
-        "banrate": 14.6558,
-        "win_diff": -0.991,
-        "pick_diff": -0.42,
-        "ban_diff": -5.818,
-        "score": 24.66,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "フェイ",
-        "lane": "MID",
-        "rank": "Master",
-        "winrate": 52.8915,
-        "pickrate": 3.2429,
-        "banrate": 15.1221,
-        "win_diff": 0.63,
-        "pick_diff": -1.419,
-        "ban_diff": -6.077,
-        "score": 35.02,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "フェイ",
-        "lane": "SUP",
-        "rank": "Master",
-        "winrate": 52.5947,
-        "pickrate": 1.1151,
-        "banrate": 15.1221,
-        "win_diff": -0.715,
-        "pick_diff": -0.411,
-        "ban_diff": -6.077,
-        "score": 31.67,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "フェイ",
-        "lane": "MID",
-        "rank": "Challenger",
-        "winrate": 52.437599999999996,
-        "pickrate": 3.2772,
-        "banrate": 16.5563,
-        "win_diff": 0.138,
-        "pick_diff": -1.442,
-        "ban_diff": -7.122,
-        "score": 13.26,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "フェイ",
-        "lane": "SUP",
-        "rank": "Challenger",
-        "winrate": 53.071400000000004,
-        "pickrate": 1.0293,
-        "banrate": 16.5563,
-        "win_diff": -0.57,
-        "pick_diff": -0.386,
-        "ban_diff": -7.122,
-        "score": 12.97,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "フェイ",
-        "lane": "MID",
-        "rank": "Legendary_rank",
-        "winrate": 52.3334,
-        "pickrate": 5.2838,
-        "banrate": 21.9036,
-        "win_diff": -1.45,
-        "pick_diff": -1.282,
-        "ban_diff": -10.565,
-        "score": 7.37,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "フェイ",
-        "lane": "SUP",
-        "rank": "Legendary_rank",
-        "winrate": 53.053399999999996,
-        "pickrate": 1.5024,
-        "banrate": 21.9036,
-        "win_diff": 3.252,
-        "pick_diff": -0.204,
-        "ban_diff": -10.565,
-        "score": 8.64,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Kalista": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "カリスタ",
-        "lane": "ADC",
-        "rank": "Legendary_rank",
-        "winrate": 49.6154,
-        "pickrate": 2.6838,
-        "banrate": 3.5967,
-        "win_diff": 3.924,
-        "pick_diff": -0.232,
-        "ban_diff": -0.793,
-        "score": 4.44,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Irelia": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "イレリア",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 45.0847,
-        "pickrate": 1.7942,
-        "banrate": 1.6868,
-        "win_diff": -2.16,
-        "pick_diff": -0.424,
-        "ban_diff": -0.255,
-        "score": 2.5,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "イレリア",
-        "lane": "TOP",
-        "rank": "Diamond",
-        "winrate": 49.1479,
-        "pickrate": 1.1819,
-        "banrate": 0.8227,
-        "win_diff": 2.031,
-        "pick_diff": -0.415,
-        "ban_diff": -0.075,
-        "score": 13.66,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "イレリア",
-        "lane": "TOP",
-        "rank": "Master",
-        "winrate": 49.4658,
-        "pickrate": 1.1606,
-        "banrate": 0.7676,
-        "win_diff": 2.186,
-        "pick_diff": -0.4,
-        "ban_diff": -0.042,
-        "score": 19.26,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "イレリア",
-        "lane": "TOP",
-        "rank": "Challenger",
-        "winrate": 49.7826,
-        "pickrate": 1.1791,
-        "banrate": 0.6363,
-        "win_diff": 2.141,
-        "pick_diff": -0.369,
-        "ban_diff": -0.017,
-        "score": 7.0,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Ornn": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "オーン",
-        "lane": "SUP",
-        "rank": "Emerald",
-        "winrate": 44.5783,
-        "pickrate": 2.1875,
-        "banrate": 0.8251,
-        "win_diff": -4.364,
-        "pick_diff": 1.032,
-        "ban_diff": 0.069,
-        "score": 4.91,
-        "trend": "win↓ pick↑ ban↑"
-      },
-      {
-        "name_ja": "オーン",
-        "lane": "SUP",
-        "rank": "Legendary_rank",
-        "winrate": 51.004400000000004,
-        "pickrate": 2.3408,
-        "banrate": 0.1262,
-        "win_diff": -2.217,
-        "pick_diff": -0.013,
-        "ban_diff": -0.039,
-        "score": 2.24,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "オーン",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 47.0149,
-        "pickrate": 1.3583,
-        "banrate": 0.8251,
-        "win_diff": -2.985,
-        "pick_diff": 0.313,
-        "ban_diff": 0.069,
-        "score": 3.18,
-        "trend": "win↓ pick↑ ban↑"
-      }
-    ]
-  },
-  "Karma": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "カルマ",
-        "lane": "SUP",
-        "rank": "Emerald",
-        "winrate": 52.087300000000006,
-        "pickrate": 2.1368,
-        "banrate": 0.4906,
-        "win_diff": 4.136,
-        "pick_diff": -0.138,
-        "ban_diff": -0.021,
-        "score": 4.22,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "カルマ",
-        "lane": "SUP",
-        "rank": "Legendary_rank",
-        "winrate": 51.644800000000004,
-        "pickrate": 7.1819,
-        "banrate": 0.6387999999999999,
-        "win_diff": 3.321,
-        "pick_diff": -0.583,
-        "ban_diff": -0.025,
-        "score": 3.62,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Hecarim": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ヘカリム",
+        "name_ja": "サイラス",
         "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 52.525299999999994,
-        "pickrate": 3.0657,
-        "banrate": 2.2709,
-        "win_diff": -2.54,
-        "pick_diff": -0.04,
-        "ban_diff": -0.203,
-        "score": 2.66,
-        "trend": "win↓ pick↓ ban↓"
+        "rank": "Diamond",
+        "winrate": 52.3969,
+        "pickrate": 4.7284,
+        "banrate": 57.7013,
+        "win_diff": 2.819,
+        "pick_diff": 0.035,
+        "ban_diff": 0.613,
+        "score": 18.86,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "サイラス",
+        "lane": "MID",
+        "rank": "Master",
+        "winrate": 49.9634,
+        "pickrate": 5.6486,
+        "banrate": 58.4361,
+        "win_diff": 2.471,
+        "pick_diff": 0.026,
+        "ban_diff": 0.762,
+        "score": 22.92,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "サイラス",
+        "lane": "TOP",
+        "rank": "Master",
+        "winrate": 50.86150000000001,
+        "pickrate": 2.0697,
+        "banrate": 58.4361,
+        "win_diff": 2.298,
+        "pick_diff": 0.007,
+        "ban_diff": 0.762,
+        "score": 21.46,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "サイラス",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 52.366299999999995,
+        "pickrate": 4.6691,
+        "banrate": 58.4361,
+        "win_diff": 2.858,
+        "pick_diff": 0.045,
+        "ban_diff": 0.762,
+        "score": 26.09,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "サイラス",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 50.0981,
+        "pickrate": 5.3179,
+        "banrate": 59.4355,
+        "win_diff": 2.518,
+        "pick_diff": 0.146,
+        "ban_diff": 1.703,
+        "score": 10.33,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "サイラス",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 51.408500000000004,
+        "pickrate": 1.9764,
+        "banrate": 59.4355,
+        "win_diff": 3.175,
+        "pick_diff": 0.01,
+        "ban_diff": 1.703,
+        "score": 12.09,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "サイラス",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 52.7161,
+        "pickrate": 4.82,
+        "banrate": 59.4355,
+        "win_diff": 3.488,
+        "pick_diff": 0.079,
+        "ban_diff": 1.703,
+        "score": 13.14,
+        "trend": "win↑ pick↑ ban↑"
       }
     ]
   },
   "Rammus": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
         "name_ja": "ラムス",
         "lane": "JG",
         "rank": "Emerald",
-        "winrate": 51.237,
-        "pickrate": 2.5403,
-        "banrate": 2.4977,
-        "win_diff": -2.312,
-        "pick_diff": 0.56,
-        "ban_diff": 0.087,
-        "score": 2.64,
-        "trend": "win↓ pick↑ ban↑"
-      }
-    ]
-  },
-  "Fiddlesticks": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "フィドルスティックス",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 45.3155,
-        "pickrate": 1.0603,
-        "banrate": 0.3061,
-        "win_diff": -4.081,
-        "pick_diff": -0.078,
-        "ban_diff": -0.05,
-        "score": 4.14,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "フィドルスティックス",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 53.7695,
-        "pickrate": 1.8408,
-        "banrate": 0.7948000000000001,
-        "win_diff": 2.398,
-        "pick_diff": -0.263,
-        "ban_diff": -0.033,
-        "score": 2.55,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Ekko": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "エコー",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 54.1694,
-        "pickrate": 3.1363000000000003,
-        "banrate": 0.7217,
-        "win_diff": 3.413,
-        "pick_diff": 0.31,
-        "ban_diff": 0.026,
-        "score": 3.58,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "エコー",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 50.9381,
-        "pickrate": 3.6678,
-        "banrate": 1.0884,
-        "win_diff": -2.924,
-        "pick_diff": -0.113,
+        "winrate": 55.3061,
+        "pickrate": 2.0149,
+        "banrate": 2.4775,
+        "win_diff": 4.069,
+        "pick_diff": -0.525,
         "ban_diff": -0.02,
-        "score": 2.99,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Syndra": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "シンドラ",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 51.5231,
-        "pickrate": 4.6589,
-        "banrate": 10.5646,
-        "win_diff": -2.826,
-        "pick_diff": 0.478,
-        "ban_diff": 0.55,
-        "score": 3.34,
-        "trend": "win↓ pick↑ ban↑"
-      }
-    ]
-  },
-  "Akali": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "アカリ",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 50.8324,
-        "pickrate": 5.48,
-        "banrate": 2.0132,
-        "win_diff": 2.907,
-        "pick_diff": -1.148,
-        "ban_diff": -0.485,
-        "score": 3.72,
+        "score": 4.34,
         "trend": "win↑ pick↓ ban↓"
       }
     ]
   },
-  "Morgana": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+  "Ambessa": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
-        "name_ja": "モルガナ",
-        "lane": "MID",
+        "name_ja": "アンベッサ",
+        "lane": "TOP",
         "rank": "Emerald",
-        "winrate": 49.3798,
-        "pickrate": 3.4323,
-        "banrate": 29.3969,
-        "win_diff": -2.782,
-        "pick_diff": 0.181,
-        "ban_diff": 0.739,
-        "score": 3.24,
-        "trend": "win↓ pick↑ ban↑"
-      }
-    ]
-  },
-  "Orianna": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "オリアナ",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 55.5796,
-        "pickrate": 3.7425,
-        "banrate": 0.9164,
-        "win_diff": 3.044,
-        "pick_diff": 0.127,
-        "ban_diff": 0.082,
-        "score": 3.15,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Rell": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "レル",
-        "lane": "SUP",
-        "rank": "Emerald",
-        "winrate": 55.5315,
-        "pickrate": 1.8692,
-        "banrate": 1.2854,
-        "win_diff": 3.416,
-        "pick_diff": -0.081,
-        "ban_diff": -0.171,
-        "score": 3.54,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Katarina": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "カタリナ",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 47.9167,
-        "pickrate": 1.4597,
-        "banrate": 1.5205,
-        "win_diff": 2.721,
-        "pick_diff": 0.172,
-        "ban_diff": -0.137,
-        "score": 2.88,
+        "winrate": 54.467200000000005,
+        "pickrate": 1.9101,
+        "banrate": 1.3734,
+        "win_diff": 2.472,
+        "pick_diff": 0.132,
+        "ban_diff": -0.009,
+        "score": 2.54,
         "trend": "win↑ pick↑ ban↓"
-      }
-    ]
-  },
-  "Nocturne": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ノクターン",
-        "lane": "JG",
-        "rank": "Diamond",
-        "winrate": 51.039199999999994,
-        "pickrate": 5.1683,
-        "banrate": 55.5625,
-        "win_diff": -1.759,
-        "pick_diff": -1.167,
-        "ban_diff": -3.546,
-        "score": 24.69,
-        "trend": "win↓ pick↓ ban↓"
       },
       {
-        "name_ja": "ノクターン",
-        "lane": "JG",
-        "rank": "Master",
-        "winrate": 50.9809,
-        "pickrate": 5.158,
-        "banrate": 58.70910000000001,
-        "win_diff": -1.8,
-        "pick_diff": -1.072,
-        "ban_diff": -4.123,
-        "score": 35.18,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ノクターン",
+        "name_ja": "アンベッサ",
         "lane": "JG",
         "rank": "Challenger",
-        "winrate": 50.8647,
-        "pickrate": 4.7101,
-        "banrate": 71.8943,
-        "win_diff": -1.957,
-        "pick_diff": -0.487,
-        "ban_diff": -5.015,
-        "score": 14.12,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ノクターン",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 51.7691,
-        "pickrate": 3.6953,
-        "banrate": 76.3599,
-        "win_diff": -0.977,
-        "pick_diff": -0.137,
-        "ban_diff": -4.78,
-        "score": 3.44,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Malphite": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "マルファイト",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 51.157,
-        "pickrate": 3.2418000000000005,
-        "banrate": 33.1394,
-        "win_diff": -2.09,
-        "pick_diff": 0.065,
-        "ban_diff": -0.143,
-        "score": 2.19,
-        "trend": "win↓ pick↑ ban↓"
-      }
-    ]
-  },
-  "Shen": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "シェン",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 51.442600000000006,
-        "pickrate": 2.1069,
-        "banrate": 0.8808,
-        "win_diff": -3.839,
-        "pick_diff": 0.039,
-        "ban_diff": 0.053,
-        "score": 3.89,
-        "trend": "win↓ pick↑ ban↑"
-      }
-    ]
-  },
-  "Sylas": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "サイラス",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 50.166999999999994,
-        "pickrate": 9.1049,
-        "banrate": 37.372499999999995,
-        "win_diff": 1.548,
-        "pick_diff": -1.238,
-        "ban_diff": -6.36,
-        "score": 5.35,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 50.1648,
-        "pickrate": 3.0755,
-        "banrate": 37.372499999999995,
-        "win_diff": 1.421,
-        "pick_diff": -0.877,
-        "ban_diff": -6.36,
-        "score": 5.04,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 50.4336,
-        "pickrate": 5.8449,
-        "banrate": 37.372499999999995,
-        "win_diff": -1.253,
-        "pick_diff": -1.129,
-        "ban_diff": -6.36,
-        "score": 5.0,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "MID",
-        "rank": "Diamond",
-        "winrate": 47.6235,
-        "pickrate": 5.8768,
-        "banrate": 57.0882,
-        "win_diff": -0.03,
-        "pick_diff": -0.712,
-        "ban_diff": -5.687,
-        "score": 19.38,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "TOP",
-        "rank": "Diamond",
-        "winrate": 48.8406,
-        "pickrate": 2.0992,
-        "banrate": 57.0882,
-        "win_diff": 1.248,
-        "pick_diff": -0.604,
-        "ban_diff": -5.687,
-        "score": 26.36,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "JG",
-        "rank": "Diamond",
-        "winrate": 49.5783,
-        "pickrate": 4.6932,
-        "banrate": 57.0882,
-        "win_diff": 0.52,
-        "pick_diff": -0.767,
-        "ban_diff": -5.687,
-        "score": 22.48,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "MID",
-        "rank": "Master",
-        "winrate": 47.4925,
-        "pickrate": 5.623,
-        "banrate": 57.674099999999996,
-        "win_diff": -0.248,
-        "pick_diff": -0.644,
-        "ban_diff": -5.611,
-        "score": 27.01,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "TOP",
-        "rank": "Master",
-        "winrate": 48.5636,
-        "pickrate": 2.0623,
-        "banrate": 57.674099999999996,
-        "win_diff": 0.855,
-        "pick_diff": -0.562,
-        "ban_diff": -5.611,
-        "score": 31.53,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "JG",
-        "rank": "Master",
-        "winrate": 49.5084,
-        "pickrate": 4.624099999999999,
-        "banrate": 57.674099999999996,
-        "win_diff": 0.701,
-        "pick_diff": -0.757,
-        "ban_diff": -5.611,
-        "score": 31.08,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "MID",
-        "rank": "Challenger",
-        "winrate": 47.5797,
-        "pickrate": 5.1718,
-        "banrate": 57.7322,
-        "win_diff": -0.09,
-        "pick_diff": -0.552,
-        "ban_diff": -5.74,
-        "score": 9.71,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "TOP",
-        "rank": "Challenger",
-        "winrate": 48.233399999999996,
-        "pickrate": 1.9668999999999999,
-        "banrate": 57.7322,
-        "win_diff": 0.535,
-        "pick_diff": -0.579,
-        "ban_diff": -5.74,
-        "score": 11.08,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "JG",
-        "rank": "Challenger",
-        "winrate": 49.228100000000005,
-        "pickrate": 4.7411,
-        "banrate": 57.7322,
-        "win_diff": 0.246,
-        "pick_diff": -0.743,
-        "ban_diff": -5.74,
-        "score": 10.46,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "MID",
-        "rank": "Legendary_rank",
-        "winrate": 49.483,
-        "pickrate": 4.5475,
-        "banrate": 64.1064,
-        "win_diff": 1.152,
-        "pick_diff": -0.099,
-        "ban_diff": -4.33,
-        "score": 3.37,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 46.7777,
-        "pickrate": 1.5838999999999999,
-        "banrate": 64.1064,
-        "win_diff": -2.585,
-        "pick_diff": -0.28,
-        "ban_diff": -4.33,
-        "score": 4.89,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "サイラス",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 52.4468,
-        "pickrate": 4.1484,
-        "banrate": 64.1064,
-        "win_diff": 2.578,
-        "pick_diff": -0.173,
-        "ban_diff": -4.33,
-        "score": 4.83,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Fizz": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "フィズ",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 49.5338,
-        "pickrate": 5.2184,
-        "banrate": 16.7745,
-        "win_diff": 1.519,
-        "pick_diff": 1.139,
-        "ban_diff": 3.406,
-        "score": 3.79,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "フィズ",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 54.7813,
-        "pickrate": 2.7348999999999997,
-        "banrate": 16.7745,
-        "win_diff": 5.243,
-        "pick_diff": 0.915,
-        "ban_diff": 3.406,
-        "score": 7.4,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "フィズ",
-        "lane": "JG",
-        "rank": "Diamond",
-        "winrate": 51.3804,
-        "pickrate": 3.9063,
-        "banrate": 4.8122,
-        "win_diff": 2.469,
-        "pick_diff": 1.99,
-        "ban_diff": 1.729,
-        "score": 25.98,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "フィズ",
-        "lane": "JG",
-        "rank": "Master",
-        "winrate": 51.3251,
-        "pickrate": 3.9626,
-        "banrate": 4.2322,
-        "win_diff": 2.416,
-        "pick_diff": 2.045,
-        "ban_diff": 1.673,
-        "score": 34.2,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "フィズ",
-        "lane": "JG",
-        "rank": "Challenger",
-        "winrate": 51.077099999999994,
-        "pickrate": 4.0325,
-        "banrate": 2.8452,
-        "win_diff": 2.341,
-        "pick_diff": 2.156,
-        "ban_diff": 1.339,
-        "score": 12.26,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "フィズ",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 50.6089,
-        "pickrate": 3.8615999999999997,
-        "banrate": 1.6114,
-        "win_diff": 2.35,
-        "pick_diff": 2.042,
-        "ban_diff": 0.766,
-        "score": 3.75,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Jayce": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ジェイス",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 51.5745,
-        "pickrate": 2.3822,
-        "banrate": 1.6057,
-        "win_diff": 2.515,
-        "pick_diff": 0.028,
-        "ban_diff": 0.104,
-        "score": 2.58,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Zilean": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ジリアン",
-        "lane": "SUP",
-        "rank": "Legendary_rank",
-        "winrate": 48.776599999999995,
-        "pickrate": 1.4531,
-        "banrate": 1.1618,
-        "win_diff": -5.146,
-        "pick_diff": -0.033,
-        "ban_diff": 0.154,
-        "score": 5.24,
-        "trend": "win↓ pick↓ ban↑"
-      }
-    ]
-  },
-  "Volibear": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ボリベア",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 52.335,
-        "pickrate": 3.9939,
-        "banrate": 10.637599999999999,
-        "win_diff": 2.846,
-        "pick_diff": -0.196,
-        "ban_diff": -0.792,
-        "score": 3.34,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ボリベア",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 50.490100000000005,
-        "pickrate": 4.5635,
-        "banrate": 2.4188,
-        "win_diff": 2.001,
-        "pick_diff": -0.156,
-        "ban_diff": 0.079,
-        "score": 2.12,
+        "winrate": 54.2102,
+        "pickrate": 1.4704,
+        "banrate": 1.6479000000000001,
+        "win_diff": 3.059,
+        "pick_diff": -0.038,
+        "ban_diff": 0.058,
+        "score": 9.32,
         "trend": "win↑ pick↓ ban↑"
       },
       {
-        "name_ja": "ボリベア",
+        "name_ja": "アンベッサ",
         "lane": "JG",
         "rank": "Legendary_rank",
-        "winrate": 49.8339,
-        "pickrate": 2.4165,
-        "banrate": 2.4188,
-        "win_diff": 2.609,
-        "pick_diff": 0.01,
-        "ban_diff": 0.079,
-        "score": 2.65,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Kassadin": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "カサディン",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 53.476800000000004,
-        "pickrate": 1.2245000000000001,
-        "banrate": 0.22300000000000003,
-        "win_diff": 2.156,
-        "pick_diff": 0.01,
-        "ban_diff": -0.052,
-        "score": 2.19,
-        "trend": "win↑ pick↑ ban↓"
-      }
-    ]
-  },
-  "Kennen": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ケネン",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 49.6599,
-        "pickrate": 1.1921,
-        "banrate": 1.4698,
-        "win_diff": -2.653,
-        "pick_diff": -0.096,
-        "ban_diff": 0.067,
-        "score": 2.73,
-        "trend": "win↓ pick↓ ban↑"
-      },
-      {
-        "name_ja": "ケネン",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 50.9246,
-        "pickrate": 1.4252,
-        "banrate": 1.4698,
-        "win_diff": -4.026,
-        "pick_diff": -0.118,
-        "ban_diff": 0.067,
-        "score": 4.12,
-        "trend": "win↓ pick↓ ban↑"
-      }
-    ]
-  },
-  "Shyvana": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "シヴァーナ",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 51.6241,
-        "pickrate": 8.2623,
-        "banrate": 2.0621,
-        "win_diff": -2.257,
-        "pick_diff": 0.927,
-        "ban_diff": 0.55,
-        "score": 2.99,
-        "trend": "win↓ pick↑ ban↑"
-      }
-    ]
-  },
-  "Jax": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ジャックス",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 54.8994,
-        "pickrate": 3.1242,
-        "banrate": 1.999,
-        "win_diff": 3.199,
-        "pick_diff": -1.143,
-        "ban_diff": -0.016,
-        "score": 3.78,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Olaf": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "オラフ",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 50.6594,
-        "pickrate": 1.4784,
-        "banrate": 1.8384999999999998,
-        "win_diff": -3.456,
-        "pick_diff": -0.172,
-        "ban_diff": -0.046,
-        "score": 3.56,
+        "winrate": 50.065000000000005,
+        "pickrate": 1.8151000000000002,
+        "banrate": 3.4697,
+        "win_diff": -3.037,
+        "pick_diff": -0.237,
+        "ban_diff": -0.047,
+        "score": 3.18,
         "trend": "win↓ pick↓ ban↓"
       }
     ]
   },
-  "Drmundo": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+  "Ezreal": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
-        "name_ja": "ドクター・ムンド",
-        "lane": "JG",
-        "rank": "Diamond",
-        "winrate": 50.2791,
-        "pickrate": 1.7543,
-        "banrate": 2.3973,
-        "win_diff": -2.342,
-        "pick_diff": -0.031,
-        "ban_diff": 0.011,
-        "score": 14.18,
-        "trend": "win↓ pick↓ ban↑"
-      },
-      {
-        "name_ja": "ドクター・ムンド",
-        "lane": "JG",
-        "rank": "Master",
-        "winrate": 50.065599999999996,
-        "pickrate": 1.7503000000000002,
-        "banrate": 2.2316,
-        "win_diff": -2.414,
-        "pick_diff": -0.036,
-        "ban_diff": 0.046,
-        "score": 19.64,
-        "trend": "win↓ pick↓ ban↑"
-      }
-    ]
-  },
-  "Fiora": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "フィオラ",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 52.2999,
-        "pickrate": 4.5131,
-        "banrate": 1.202,
-        "win_diff": 2.019,
-        "pick_diff": -0.12,
-        "ban_diff": 0.011,
-        "score": 2.08,
-        "trend": "win↑ pick↓ ban↑"
-      }
-    ]
-  },
-  "Diana": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ダイアナ",
-        "lane": "MID",
+        "name_ja": "エズリアル",
+        "lane": "ADC",
         "rank": "Emerald",
-        "winrate": 50.185900000000004,
-        "pickrate": 1.0907,
-        "banrate": 0.6183,
-        "win_diff": 2.117,
-        "pick_diff": 0.023,
-        "ban_diff": 0.012,
-        "score": 2.13,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ダイアナ",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 49.6855,
-        "pickrate": 1.2765,
-        "banrate": 0.0723,
-        "win_diff": 2.245,
-        "pick_diff": -0.205,
-        "ban_diff": 0.008,
-        "score": 2.35,
+        "winrate": 54.213100000000004,
+        "pickrate": 12.5419,
+        "banrate": 2.1073999999999997,
+        "win_diff": 2.182,
+        "pick_diff": -0.437,
+        "ban_diff": 0.1,
+        "score": 2.45,
         "trend": "win↑ pick↓ ban↑"
-      }
-    ]
-  },
-  "Zed": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ゼド",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 50.63290000000001,
-        "pickrate": 1.4415,
-        "banrate": 3.4242000000000004,
-        "win_diff": -3.902,
-        "pick_diff": 0.094,
-        "ban_diff": 0.222,
-        "score": 4.06,
-        "trend": "win↓ pick↑ ban↑"
       }
     ]
   },
   "Akshan": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
         "name_ja": "アクシャン",
         "lane": "MID",
         "rank": "Legendary_rank",
-        "winrate": 50.3852,
-        "pickrate": 1.4887,
-        "banrate": 0.1353,
-        "win_diff": 2.523,
-        "pick_diff": 0.112,
-        "ban_diff": 0.043,
-        "score": 2.6,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Masteryi": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "マスター・イー",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 47.9925,
-        "pickrate": 17.2691,
-        "banrate": 38.3964,
-        "win_diff": -2.201,
-        "pick_diff": 0.325,
-        "ban_diff": -0.332,
-        "score": 2.53,
+        "winrate": 47.8327,
+        "pickrate": 1.5519,
+        "banrate": 0.131,
+        "win_diff": -2.552,
+        "pick_diff": 0.063,
+        "ban_diff": -0.004,
+        "score": 2.59,
         "trend": "win↓ pick↑ ban↓"
-      }
-    ]
-  },
-  "Kayn": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ケイン",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 48.1972,
-        "pickrate": 5.280399999999999,
-        "banrate": 2.4911,
-        "win_diff": -2.229,
-        "pick_diff": -0.955,
-        "ban_diff": -0.772,
-        "score": 3.09,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Camille": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "カミール",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 53.0864,
-        "pickrate": 1.8064,
-        "banrate": 0.2575,
-        "win_diff": 2.799,
-        "pick_diff": -0.056,
-        "ban_diff": -0.008,
-        "score": 2.83,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Chogath": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "チョ＝ガス",
-        "lane": "TOP",
-        "rank": "Challenger",
-        "winrate": 50.2003,
-        "pickrate": 6.5397,
-        "banrate": 27.511799999999997,
-        "win_diff": -0.694,
-        "pick_diff": -0.703,
-        "ban_diff": -3.614,
-        "score": 8.56,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "チョ＝ガス",
-        "lane": "JG",
-        "rank": "Challenger",
-        "winrate": 50.664,
-        "pickrate": 7.4209,
-        "banrate": 27.511799999999997,
-        "win_diff": -0.298,
-        "pick_diff": -0.382,
-        "ban_diff": -3.614,
-        "score": 6.89,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "チョ＝ガス",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 49.5553,
-        "pickrate": 5.0292,
-        "banrate": 27.543,
-        "win_diff": -0.66,
-        "pick_diff": -0.754,
-        "ban_diff": -3.809,
-        "score": 2.94,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "チョ＝ガス",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 49.379,
-        "pickrate": 5.3561,
-        "banrate": 27.543,
-        "win_diff": -0.191,
-        "pick_diff": -0.567,
-        "ban_diff": -3.809,
-        "score": 2.38,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Soraka": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ソラカ",
-        "lane": "SUP",
-        "rank": "Emerald",
-        "winrate": 49.6259,
-        "pickrate": 4.0649,
-        "banrate": 2.1247,
-        "win_diff": -2.674,
-        "pick_diff": -0.055,
-        "ban_diff": -0.063,
-        "score": 2.73,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Yone": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ヨネ",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 47.2517,
-        "pickrate": 2.1024000000000003,
-        "banrate": 8.2919,
-        "win_diff": -2.587,
-        "pick_diff": -0.268,
-        "ban_diff": -0.115,
-        "score": 2.78,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ヨネ",
-        "lane": "MID",
-        "rank": "Legendary_rank",
-        "winrate": 50.1725,
-        "pickrate": 4.6542,
-        "banrate": 4.318099999999999,
-        "win_diff": 3.159,
-        "pick_diff": 0.22,
-        "ban_diff": -0.381,
-        "score": 3.46,
-        "trend": "win↑ pick↑ ban↓"
-      }
-    ]
-  },
-  "Veigar": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ベイガー",
-        "lane": "SUP",
-        "rank": "Legendary_rank",
-        "winrate": 45.1957,
-        "pickrate": 1.9337,
-        "banrate": 5.6003,
-        "win_diff": -2.706,
-        "pick_diff": 0.046,
-        "ban_diff": 0.749,
-        "score": 3.1,
-        "trend": "win↓ pick↑ ban↑"
-      }
-    ]
-  },
-  "Yunara": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ユナラ",
-        "lane": "ADC",
-        "rank": "Master",
-        "winrate": 50.00790000000001,
-        "pickrate": 7.7922,
-        "banrate": 4.0434,
-        "win_diff": 1.924,
-        "pick_diff": 3.058,
-        "ban_diff": 1.336,
-        "score": 32.97,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ユナラ",
-        "lane": "ADC",
-        "rank": "Challenger",
-        "winrate": 49.613800000000005,
-        "pickrate": 7.706499999999999,
-        "banrate": 3.5746,
-        "win_diff": 1.825,
-        "pick_diff": 3.35,
-        "ban_diff": 1.449,
-        "score": 12.67,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ユナラ",
-        "lane": "ADC",
-        "rank": "Legendary_rank",
-        "winrate": 49.2498,
-        "pickrate": 8.637400000000001,
-        "banrate": 3.5520000000000005,
-        "win_diff": 0.278,
-        "pick_diff": 3.352,
-        "ban_diff": 1.532,
-        "score": 2.72,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "MonkeyKing": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ウーコン",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 48.2609,
-        "pickrate": 2.3314999999999997,
-        "banrate": 0.8170000000000001,
-        "win_diff": -2.92,
-        "pick_diff": -0.191,
-        "ban_diff": 0.024,
-        "score": 3.03,
-        "trend": "win↓ pick↓ ban↑"
-      }
-    ]
-  },
-  "Amumu": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "アムム",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 51.4798,
-        "pickrate": 2.6031,
-        "banrate": 0.2088,
-        "win_diff": -3.883,
-        "pick_diff": 0.138,
-        "ban_diff": -0.045,
-        "score": 3.97,
-        "trend": "win↓ pick↑ ban↓"
-      },
-      {
-        "name_ja": "アムム",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 56.0462,
-        "pickrate": 2.779,
-        "banrate": 0.0562,
-        "win_diff": 4.182,
-        "pick_diff": 0.108,
-        "ban_diff": -0.038,
-        "score": 4.25,
-        "trend": "win↑ pick↑ ban↓"
-      }
-    ]
-  },
-  "Swain": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "スウェイン",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 49.1406,
-        "pickrate": 2.595,
-        "banrate": 10.7491,
-        "win_diff": -2.137,
-        "pick_diff": 0.801,
-        "ban_diff": -0.127,
-        "score": 2.6,
-        "trend": "win↓ pick↑ ban↓"
-      },
-      {
-        "name_ja": "スウェイン",
-        "lane": "SUP",
-        "rank": "Emerald",
-        "winrate": 46.6152,
-        "pickrate": 5.5104,
-        "banrate": 10.7491,
-        "win_diff": -2.98,
-        "pick_diff": 1.733,
-        "ban_diff": -0.127,
-        "score": 3.91,
-        "trend": "win↓ pick↑ ban↓"
-      }
-    ]
-  },
-  "Teemo": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ティーモ",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 50.260400000000004,
-        "pickrate": 2.3355,
-        "banrate": 28.594,
-        "win_diff": -3.189,
-        "pick_diff": 0.143,
-        "ban_diff": 2.154,
-        "score": 4.34,
-        "trend": "win↓ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ティーモ",
-        "lane": "MID",
-        "rank": "Legendary_rank",
-        "winrate": 52.5285,
-        "pickrate": 2.5175,
-        "banrate": 12.4726,
-        "win_diff": 2.184,
-        "pick_diff": 0.215,
-        "ban_diff": 1.098,
-        "score": 2.84,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ティーモ",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 50.8046,
-        "pickrate": 4.4901,
-        "banrate": 12.4726,
-        "win_diff": 2.261,
-        "pick_diff": 0.137,
-        "ban_diff": 1.098,
-        "score": 2.88,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Sion": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "サイオン",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 45.454499999999996,
-        "pickrate": 1.1597,
-        "banrate": 0.42779999999999996,
-        "win_diff": -3.533,
-        "pick_diff": -0.35,
-        "ban_diff": 0.026,
-        "score": 3.72,
-        "trend": "win↓ pick↓ ban↑"
-      },
-      {
-        "name_ja": "サイオン",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 47.957300000000004,
-        "pickrate": 2.4704,
-        "banrate": 0.1629,
-        "win_diff": -3.833,
-        "pick_diff": -0.248,
-        "ban_diff": 0.045,
-        "score": 3.98,
-        "trend": "win↓ pick↓ ban↑"
-      }
-    ]
-  },
-  "Reksai": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "レク＝サイ",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 50.33109999999999,
-        "pickrate": 1.0357999999999998,
-        "banrate": 3.639,
-        "win_diff": 11.749,
-        "pick_diff": -0.045,
-        "ban_diff": -0.113,
-        "score": 11.83,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "レク＝サイ",
-        "lane": "JG",
-        "rank": "Emerald",
-        "winrate": 51.0895,
-        "pickrate": 4.373,
-        "banrate": 3.2641000000000004,
-        "win_diff": 8.685,
-        "pick_diff": -0.596,
-        "ban_diff": 0.375,
-        "score": 9.17,
-        "trend": "win↑ pick↓ ban↑"
-      },
-      {
-        "name_ja": "レク＝サイ",
-        "lane": "TOP",
-        "rank": "Diamond",
-        "winrate": 47.5561,
-        "pickrate": 1.0253999999999999,
-        "banrate": 8.663400000000001,
-        "win_diff": 12.378,
-        "pick_diff": -0.41,
-        "ban_diff": -4.47,
-        "score": 88.91,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "レク＝サイ",
-        "lane": "JG",
-        "rank": "Diamond",
-        "winrate": 51.6283,
-        "pickrate": 4.9178,
-        "banrate": 10.4047,
-        "win_diff": 12.268,
-        "pick_diff": 1.014,
-        "ban_diff": 3.284,
-        "score": 86.5,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "レク＝サイ",
-        "lane": "JG",
-        "rank": "Master",
-        "winrate": 51.6618,
-        "pickrate": 4.9194,
-        "banrate": 10.9373,
-        "win_diff": 12.17,
-        "pick_diff": 1.169,
-        "ban_diff": 3.489,
-        "score": 115.99,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "レク＝サイ",
-        "lane": "TOP",
-        "rank": "Challenger",
-        "winrate": 47.5556,
-        "pickrate": 1.0664,
-        "banrate": 10.283299999999999,
-        "win_diff": 13.215,
-        "pick_diff": -0.598,
-        "ban_diff": -7.236,
-        "score": 51.4,
-        "trend": "win↑ pick↓ ban↓"
-      },
-      {
-        "name_ja": "レク＝サイ",
-        "lane": "JG",
-        "rank": "Challenger",
-        "winrate": 51.160399999999996,
-        "pickrate": 5.3381,
-        "banrate": 13.4263,
-        "win_diff": 11.392,
-        "pick_diff": 1.519,
-        "ban_diff": 4.775,
-        "score": 43.62,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "レク＝サイ",
-        "lane": "JG",
-        "rank": "Legendary_rank",
-        "winrate": 55.5367,
-        "pickrate": 5.4168,
-        "banrate": 20.2051,
-        "win_diff": 12.482,
-        "pick_diff": 2.956,
-        "ban_diff": 12.811,
-        "score": 20.37,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Gragas": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "グラガス",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 52.7961,
-        "pickrate": 1.3946,
-        "banrate": 0.1044,
-        "win_diff": 3.982,
-        "pick_diff": 0.249,
-        "ban_diff": 0.058,
-        "score": 4.14,
-        "trend": "win↑ pick↑ ban↑"
       }
     ]
   },
   "Warwick": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
         "name_ja": "ワーウィック",
         "lane": "JG",
         "rank": "Emerald",
-        "winrate": 43.0407,
-        "pickrate": 1.8936000000000002,
-        "banrate": 0.4176,
-        "win_diff": -5.899,
-        "pick_diff": 0.02,
-        "ban_diff": 0.023,
-        "score": 5.92,
-        "trend": "win↓ pick↑ ban↑"
-      },
+        "winrate": 46.5608,
+        "pickrate": 1.9429999999999998,
+        "banrate": 0.44209999999999994,
+        "win_diff": 3.52,
+        "pick_diff": 0.049,
+        "ban_diff": 0.024,
+        "score": 3.56,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Talon": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
       {
-        "name_ja": "ワーウィック",
+        "name_ja": "タロン",
         "lane": "JG",
         "rank": "Diamond",
-        "winrate": 51.139900000000004,
-        "pickrate": 1.7915,
-        "banrate": 0.3765,
-        "win_diff": 2.429,
-        "pick_diff": 0.079,
-        "ban_diff": -0.024,
-        "score": 14.88,
-        "trend": "win↑ pick↑ ban↓"
+        "winrate": 52.73179999999999,
+        "pickrate": 2.3897000000000004,
+        "banrate": 1.0524,
+        "win_diff": 3.022,
+        "pick_diff": 0.291,
+        "ban_diff": 0.073,
+        "score": 19.22,
+        "trend": "win↑ pick↑ ban↑"
       },
       {
-        "name_ja": "ワーウィック",
+        "name_ja": "タロン",
         "lane": "JG",
         "rank": "Master",
-        "winrate": 50.9881,
-        "pickrate": 1.7816999999999998,
-        "banrate": 0.3754,
-        "win_diff": 2.159,
-        "pick_diff": 0.085,
-        "ban_diff": -0.017,
-        "score": 17.68,
-        "trend": "win↑ pick↑ ban↓"
+        "winrate": 52.9842,
+        "pickrate": 2.414,
+        "banrate": 1.077,
+        "win_diff": 3.293,
+        "pick_diff": 0.284,
+        "ban_diff": 0.079,
+        "score": 27.8,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "タロン",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 53.4767,
+        "pickrate": 2.8857,
+        "banrate": 1.5519,
+        "win_diff": 3.886,
+        "pick_diff": 0.381,
+        "ban_diff": 0.117,
+        "score": 12.41,
+        "trend": "win↑ pick↑ ban↑"
       }
     ]
   },
-  "Riven": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+  "Brand": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
-        "name_ja": "リヴェン",
+        "name_ja": "ブランド",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 49.0786,
+        "pickrate": 8.8143,
+        "banrate": 17.279,
+        "win_diff": -3.359,
+        "pick_diff": -0.376,
+        "ban_diff": 0.273,
+        "score": 3.68,
+        "trend": "win↓ pick↓ ban↑"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 49.6933,
+        "pickrate": 3.3514000000000004,
+        "banrate": 17.279,
+        "win_diff": -3.97,
+        "pick_diff": 0.031,
+        "ban_diff": 0.273,
+        "score": 4.12,
+        "trend": "win↓ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "MID",
+        "rank": "Diamond",
+        "winrate": 49.5936,
+        "pickrate": 9.3027,
+        "banrate": 12.1014,
+        "win_diff": -2.059,
+        "pick_diff": -0.499,
+        "ban_diff": -0.746,
+        "score": 16.09,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "SUP",
+        "rank": "Diamond",
+        "winrate": 49.1654,
+        "pickrate": 2.8919,
+        "banrate": 12.1014,
+        "win_diff": -3.315,
+        "pick_diff": -0.168,
+        "ban_diff": -0.746,
+        "score": 22.63,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "MID",
+        "rank": "Master",
+        "winrate": 49.376,
+        "pickrate": 9.3509,
+        "banrate": 11.7036,
+        "win_diff": -2.235,
+        "pick_diff": -0.508,
+        "ban_diff": -0.786,
+        "score": 23.06,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 48.9903,
+        "pickrate": 2.8539,
+        "banrate": 11.7036,
+        "win_diff": -3.344,
+        "pick_diff": -0.176,
+        "ban_diff": -0.786,
+        "score": 30.6,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 48.003299999999996,
+        "pickrate": 8.720600000000001,
+        "banrate": 8.593,
+        "win_diff": -3.386,
+        "pick_diff": -0.78,
+        "ban_diff": -1.478,
+        "score": 13.55,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 47.6265,
+        "pickrate": 2.4006,
+        "banrate": 8.593,
+        "win_diff": -4.057,
+        "pick_diff": -0.239,
+        "ban_diff": -1.478,
+        "score": 14.75,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "MID",
+        "rank": "Legendary_rank",
+        "winrate": 48.3395,
+        "pickrate": 6.6456,
+        "banrate": 4.1825,
+        "win_diff": -2.158,
+        "pick_diff": -0.504,
+        "ban_diff": -0.183,
+        "score": 2.5,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ブランド",
+        "lane": "SUP",
+        "rank": "Legendary_rank",
+        "winrate": 45.8505,
+        "pickrate": 2.0051,
+        "banrate": 4.1825,
+        "win_diff": -2.005,
+        "pick_diff": -0.001,
+        "ban_diff": -0.183,
+        "score": 2.1,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Fiddlesticks": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "フィドルスティックス",
         "lane": "JG",
         "rank": "Emerald",
-        "winrate": 51.479299999999995,
-        "pickrate": 1.3705,
-        "banrate": 1.6077000000000001,
-        "win_diff": 3.023,
-        "pick_diff": -0.064,
-        "ban_diff": -0.16,
-        "score": 3.14,
-        "trend": "win↑ pick↓ ban↓"
-      }
-    ]
-  },
-  "Gnar": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ナー",
-        "lane": "TOP",
-        "rank": "Emerald",
-        "winrate": 48.5792,
-        "pickrate": 2.9964999999999997,
-        "banrate": 0.7501,
-        "win_diff": -2.187,
-        "pick_diff": 0.902,
-        "ban_diff": 0.108,
-        "score": 2.69,
-        "trend": "win↓ pick↑ ban↑"
+        "winrate": 51.779399999999995,
+        "pickrate": 1.1555,
+        "banrate": 0.3146,
+        "win_diff": 6.464,
+        "pick_diff": 0.095,
+        "ban_diff": 0.009,
+        "score": 6.52,
+        "trend": "win↑ pick↑ ban↑"
       }
     ]
   },
   "Lucian": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
         "name_ja": "ルシアン",
         "lane": "ADC",
-        "rank": "Legendary_rank",
-        "winrate": 47.5148,
-        "pickrate": 3.8765,
-        "banrate": 0.0115,
-        "win_diff": -3.507,
-        "pick_diff": -0.389,
-        "ban_diff": -0.021,
-        "score": 3.71,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Nasus": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ナサス",
-        "lane": "TOP",
         "rank": "Emerald",
-        "winrate": 48.1487,
-        "pickrate": 13.415099999999999,
-        "banrate": 5.1312999999999995,
-        "win_diff": 1.083,
-        "pick_diff": 5.344,
-        "ban_diff": 2.621,
-        "score": 5.07,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ナサス",
-        "lane": "TOP",
-        "rank": "Diamond",
-        "winrate": 48.0711,
-        "pickrate": 12.331100000000001,
-        "banrate": 6.1931,
-        "win_diff": 1.516,
-        "pick_diff": 5.607,
-        "ban_diff": 3.656,
-        "score": 36.88,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ナサス",
-        "lane": "TOP",
-        "rank": "Master",
-        "winrate": 48.0634,
-        "pickrate": 12.185699999999999,
-        "banrate": 6.2382,
-        "win_diff": 1.479,
-        "pick_diff": 5.583,
-        "ban_diff": 3.716,
-        "score": 49.03,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ナサス",
-        "lane": "MID",
-        "rank": "Challenger",
-        "winrate": 49.8397,
-        "pickrate": 1.9538,
-        "banrate": 6.4124,
-        "win_diff": 0.476,
-        "pick_diff": 0.954,
-        "ban_diff": 4.0,
-        "score": 8.86,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ナサス",
-        "lane": "TOP",
-        "rank": "Challenger",
-        "winrate": 48.203,
-        "pickrate": 11.3159,
-        "banrate": 6.4124,
-        "win_diff": 0.951,
-        "pick_diff": 5.283,
-        "ban_diff": 4.05,
-        "score": 16.85,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ナサス",
-        "lane": "MID",
-        "rank": "Legendary_rank",
-        "winrate": 50.492000000000004,
-        "pickrate": 1.8649,
-        "banrate": 5.832,
-        "win_diff": 3.101,
-        "pick_diff": 0.824,
-        "ban_diff": 3.767,
-        "score": 5.4,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ナサス",
-        "lane": "TOP",
-        "rank": "Legendary_rank",
-        "winrate": 48.7299,
-        "pickrate": 9.0755,
-        "banrate": 5.832,
-        "win_diff": -1.055,
-        "pick_diff": 4.349,
-        "ban_diff": 3.767,
-        "score": 5.11,
-        "trend": "win↓ pick↑ ban↑"
+        "winrate": 51.336499999999994,
+        "pickrate": 5.2306,
+        "banrate": 0.477,
+        "win_diff": 2.436,
+        "pick_diff": -0.026,
+        "ban_diff": 0.027,
+        "score": 2.46,
+        "trend": "win↑ pick↓ ban↑"
       }
     ]
   },
-  "Lulu": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+  "Yone": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
-        "name_ja": "ルル",
-        "lane": "SUP",
-        "rank": "Diamond",
-        "winrate": 50.1471,
-        "pickrate": 9.8866,
-        "banrate": 13.117899999999999,
-        "win_diff": 2.636,
-        "pick_diff": 2.476,
-        "ban_diff": 4.612,
-        "score": 37.08,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ルル",
-        "lane": "SUP",
-        "rank": "Master",
-        "winrate": 50.06119999999999,
-        "pickrate": 10.1252,
-        "banrate": 13.6323,
-        "win_diff": 2.5,
-        "pick_diff": 2.595,
-        "ban_diff": 4.769,
-        "score": 49.45,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ルル",
-        "lane": "SUP",
-        "rank": "Challenger",
-        "winrate": 50.1922,
-        "pickrate": 12.1526,
-        "banrate": 17.827299999999997,
-        "win_diff": 2.199,
-        "pick_diff": 2.512,
-        "ban_diff": 5.924,
-        "score": 19.25,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ルル",
-        "lane": "SUP",
-        "rank": "Legendary_rank",
-        "winrate": 49.6507,
-        "pickrate": 11.164,
-        "banrate": 18.0925,
-        "win_diff": 1.156,
-        "pick_diff": 3.684,
-        "ban_diff": 8.006,
-        "score": 7.0,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Kayle": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ケイル",
+        "name_ja": "ヨネ",
         "lane": "MID",
         "rank": "Emerald",
-        "winrate": 47.4839,
-        "pickrate": 1.5712,
-        "banrate": 0.74,
-        "win_diff": -2.202,
-        "pick_diff": -0.13,
-        "ban_diff": -0.076,
-        "score": 2.3,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Vladimir": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ブラッドミア",
-        "lane": "MID",
-        "rank": "Emerald",
-        "winrate": 50.5462,
-        "pickrate": 2.0416,
-        "banrate": 2.1612,
-        "win_diff": -4.08,
-        "pick_diff": -1.74,
-        "ban_diff": -0.872,
-        "score": 5.39,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ブラッドミア",
-        "lane": "MID",
-        "rank": "Diamond",
-        "winrate": 49.1749,
-        "pickrate": 2.6106000000000003,
-        "banrate": 2.4967,
-        "win_diff": -3.109,
-        "pick_diff": -3.144,
-        "ban_diff": -2.036,
-        "score": 34.19,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ブラッドミア",
-        "lane": "MID",
-        "rank": "Master",
-        "winrate": 48.8944,
-        "pickrate": 2.6379,
-        "banrate": 2.524,
-        "win_diff": -3.278,
-        "pick_diff": -3.237,
-        "ban_diff": -2.084,
-        "score": 47.5,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ブラッドミア",
-        "lane": "MID",
-        "rank": "Challenger",
-        "winrate": 48.546499999999995,
-        "pickrate": 2.9097999999999997,
-        "banrate": 2.8056,
-        "win_diff": -3.627,
-        "pick_diff": -3.85,
-        "ban_diff": -2.518,
-        "score": 20.43,
-        "trend": "win↓ pick↓ ban↓"
-      },
-      {
-        "name_ja": "ブラッドミア",
-        "lane": "MID",
-        "rank": "Legendary_rank",
-        "winrate": 49.605900000000005,
-        "pickrate": 4.0738,
-        "banrate": 3.5772,
-        "win_diff": -2.627,
-        "pick_diff": -4.646,
-        "ban_diff": -4.19,
-        "score": 7.04,
-        "trend": "win↓ pick↓ ban↓"
-      }
-    ]
-  },
-  "Senna": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "セナ",
-        "lane": "SUP",
-        "rank": "Emerald",
-        "winrate": 52.6066,
-        "pickrate": 5.133299999999999,
-        "banrate": 2.4004000000000003,
-        "win_diff": 3.203,
-        "pick_diff": 0.011,
-        "ban_diff": -0.255,
-        "score": 3.34,
-        "trend": "win↑ pick↑ ban↓"
-      }
-    ]
-  },
-  "Tristana": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "トリスターナ",
-        "lane": "ADC",
-        "rank": "Emerald",
-        "winrate": 49.818,
-        "pickrate": 11.1424,
-        "banrate": 0.8737999999999999,
-        "win_diff": 2.717,
-        "pick_diff": 2.26,
-        "ban_diff": 0.253,
-        "score": 3.97,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "トリスターナ",
-        "lane": "ADC",
-        "rank": "Diamond",
-        "winrate": 50.220299999999995,
-        "pickrate": 10.6345,
-        "banrate": 0.4305,
-        "win_diff": 2.263,
-        "pick_diff": 2.501,
+        "winrate": 50.3147,
+        "pickrate": 5.2265,
+        "banrate": 8.4442,
+        "win_diff": 2.312,
+        "pick_diff": 0.099,
         "ban_diff": 0.152,
-        "score": 21.54,
+        "score": 2.44,
         "trend": "win↑ pick↑ ban↑"
       },
       {
-        "name_ja": "トリスターナ",
-        "lane": "ADC",
-        "rank": "Master",
-        "winrate": 50.306700000000006,
-        "pickrate": 10.607999999999999,
-        "banrate": 0.41009999999999996,
-        "win_diff": 2.285,
-        "pick_diff": 2.52,
-        "ban_diff": 0.151,
-        "score": 28.96,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "トリスターナ",
-        "lane": "ADC",
-        "rank": "Challenger",
-        "winrate": 50.416799999999995,
-        "pickrate": 9.9773,
-        "banrate": 0.30079999999999996,
-        "win_diff": 2.45,
-        "pick_diff": 2.625,
-        "ban_diff": 0.144,
-        "score": 11.5,
-        "trend": "win↑ pick↑ ban↑"
-      }
-    ]
-  },
-  "Velkoz": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
-    "diff_data": [
-      {
-        "name_ja": "ヴェル＝コズ",
-        "lane": "SUP",
-        "rank": "Emerald",
-        "winrate": 54.110899999999994,
-        "pickrate": 1.0603,
-        "banrate": 0.6792,
-        "win_diff": 7.376,
-        "pick_diff": 0.008,
-        "ban_diff": 0.01,
-        "score": 7.39,
-        "trend": "win↑ pick↑ ban↑"
-      },
-      {
-        "name_ja": "ヴェル＝コズ",
+        "name_ja": "ヨネ",
         "lane": "MID",
         "rank": "Legendary_rank",
-        "winrate": 48.8189,
-        "pickrate": 2.0392,
-        "banrate": 0.1778,
-        "win_diff": -2.281,
-        "pick_diff": 0.188,
-        "ban_diff": -0.054,
-        "score": 2.4,
-        "trend": "win↓ pick↑ ban↓"
-      },
-      {
-        "name_ja": "ヴェル＝コズ",
-        "lane": "SUP",
-        "rank": "Legendary_rank",
-        "winrate": 51.582300000000004,
-        "pickrate": 1.0873000000000002,
-        "banrate": 0.1778,
-        "win_diff": 3.931,
-        "pick_diff": 0.075,
-        "ban_diff": -0.054,
-        "score": 4.0,
-        "trend": "win↑ pick↑ ban↓"
+        "winrate": 47.659099999999995,
+        "pickrate": 4.487,
+        "banrate": 3.9406,
+        "win_diff": -2.513,
+        "pick_diff": -0.167,
+        "ban_diff": -0.377,
+        "score": 2.79,
+        "trend": "win↓ pick↓ ban↓"
       }
     ]
   },
-  "Poppy": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+  "Galio": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
-        "name_ja": "ポッピー",
-        "lane": "TOP",
+        "name_ja": "ガリオ",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 48.814800000000005,
+        "pickrate": 2.7757,
+        "banrate": 5.0085,
+        "win_diff": -2.299,
+        "pick_diff": -0.044,
+        "ban_diff": -0.078,
+        "score": 2.36,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ガリオ",
+        "lane": "SUP",
         "rank": "Legendary_rank",
-        "winrate": 51.288999999999994,
-        "pickrate": 1.6905,
-        "banrate": 0.2535,
-        "win_diff": 3.646,
-        "pick_diff": 0.082,
-        "ban_diff": -0.065,
-        "score": 3.72,
+        "winrate": 52.834,
+        "pickrate": 4.0811,
+        "banrate": 6.1251,
+        "win_diff": 2.27,
+        "pick_diff": 0.012,
+        "ban_diff": -0.215,
+        "score": 2.38,
         "trend": "win↑ pick↑ ban↓"
       }
     ]
   },
   "Aatrox": {
-    "patch_name": "ワイルドリフト パッチノート 7.3h",
-    "updatetime": "2026/12/23",
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
     "diff_data": [
       {
         "name_ja": "エイトロックス",
+        "lane": "TOP",
+        "rank": "Emerald",
+        "winrate": 50.9146,
+        "pickrate": 7.531300000000001,
+        "banrate": 20.3919,
+        "win_diff": 2.12,
+        "pick_diff": 0.385,
+        "ban_diff": 0.929,
+        "score": 2.78,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "エイトロックス",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 48.0272,
+        "pickrate": 1.5112,
+        "banrate": 20.3919,
+        "win_diff": 5.001,
+        "pick_diff": -0.03,
+        "ban_diff": 0.929,
+        "score": 5.48,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "エイトロックス",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 48.5736,
+        "pickrate": 1.1384,
+        "banrate": 9.0271,
+        "win_diff": 2.383,
+        "pick_diff": 0.006,
+        "ban_diff": 0.779,
+        "score": 8.33,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Ryze": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ライズ",
+        "lane": "MID",
+        "rank": "Master",
+        "winrate": 50.205,
+        "pickrate": 2.3301,
+        "banrate": 1.0543,
+        "win_diff": 2.161,
+        "pick_diff": -0.068,
+        "ban_diff": 0.059,
+        "score": 17.8,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "ライズ",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 49.8114,
+        "pickrate": 2.2295,
+        "banrate": 0.8165,
+        "win_diff": 2.5,
+        "pick_diff": -0.09,
+        "ban_diff": 0.043,
+        "score": 7.7,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Smolder": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "スモルダー",
+        "lane": "TOP",
+        "rank": "Emerald",
+        "winrate": 52.4074,
+        "pickrate": 1.1103,
+        "banrate": 7.0173,
+        "win_diff": 2.587,
+        "pick_diff": 0.068,
+        "ban_diff": 0.558,
+        "score": 2.9,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "スモルダー",
+        "lane": "ADC",
+        "rank": "Master",
+        "winrate": 53.6548,
+        "pickrate": 9.975399999999999,
+        "banrate": 6.840400000000001,
+        "win_diff": 2.051,
+        "pick_diff": 0.471,
+        "ban_diff": 0.111,
+        "score": 18.74,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "スモルダー",
+        "lane": "ADC",
+        "rank": "Challenger",
+        "winrate": 53.967699999999994,
+        "pickrate": 11.6747,
+        "banrate": 8.4486,
+        "win_diff": 2.246,
+        "pick_diff": 0.743,
+        "ban_diff": 0.175,
+        "score": 8.11,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "スモルダー",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 46.291399999999996,
+        "pickrate": 1.7821,
+        "banrate": 17.7617,
+        "win_diff": -2.152,
+        "pick_diff": 0.014,
+        "ban_diff": 0.395,
+        "score": 2.36,
+        "trend": "win↓ pick↑ ban↑"
+      }
+    ]
+  },
+  "Camille": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "カミール",
+        "lane": "TOP",
+        "rank": "Diamond",
+        "winrate": 52.3776,
+        "pickrate": 2.6602,
+        "banrate": 0.214,
+        "win_diff": 2.989,
+        "pick_diff": 0.121,
+        "ban_diff": 0.028,
+        "score": 18.38,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "カミール",
+        "lane": "TOP",
+        "rank": "Master",
+        "winrate": 52.2989,
+        "pickrate": 2.7148,
+        "banrate": 0.2137,
+        "win_diff": 2.959,
+        "pick_diff": 0.118,
+        "ban_diff": 0.029,
+        "score": 24.27,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "カミール",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 52.9958,
+        "pickrate": 3.1553999999999998,
+        "banrate": 0.2447,
+        "win_diff": 3.469,
+        "pick_diff": 0.234,
+        "ban_diff": 0.048,
+        "score": 10.83,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "カミール",
         "lane": "JG",
         "rank": "Legendary_rank",
-        "winrate": 44.0305,
-        "pickrate": 1.3545,
-        "banrate": 8.4791,
-        "win_diff": -3.239,
-        "pick_diff": -0.097,
-        "ban_diff": 0.945,
-        "score": 3.76,
+        "winrate": 49.6,
+        "pickrate": 1.0327,
+        "banrate": 0.3387,
+        "win_diff": 2.766,
+        "pick_diff": 0.025,
+        "ban_diff": -0.024,
+        "score": 2.79,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Gwen": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "グウェン",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 55.2381,
+        "pickrate": 2.1589,
+        "banrate": 2.5557,
+        "win_diff": 4.222,
+        "pick_diff": 0.065,
+        "ban_diff": -0.179,
+        "score": 4.34,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Sett": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "セト",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 56.828199999999995,
+        "pickrate": 1.4002000000000001,
+        "banrate": 2.605,
+        "win_diff": 2.313,
+        "pick_diff": 0.188,
+        "ban_diff": 0.02,
+        "score": 2.42,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Volibear": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ボリベア",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 48.903600000000004,
+        "pickrate": 4.0319,
+        "banrate": 10.8025,
+        "win_diff": -3.431,
+        "pick_diff": 0.038,
+        "ban_diff": 0.165,
+        "score": 3.53,
+        "trend": "win↓ pick↑ ban↑"
+      }
+    ]
+  },
+  "Jayce": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ジェイス",
+        "lane": "MID",
+        "rank": "Diamond",
+        "winrate": 51.1858,
+        "pickrate": 1.7779,
+        "banrate": 3.7008,
+        "win_diff": 3.029,
+        "pick_diff": 0.025,
+        "ban_diff": 0.285,
+        "score": 19.1,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ジェイス",
+        "lane": "MID",
+        "rank": "Master",
+        "winrate": 50.8745,
+        "pickrate": 1.7840000000000003,
+        "banrate": 3.8324,
+        "win_diff": 2.554,
+        "pick_diff": 0.034,
+        "ban_diff": 0.298,
+        "score": 21.75,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ジェイス",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 52.1594,
+        "pickrate": 1.9135,
+        "banrate": 5.0372,
+        "win_diff": 2.667,
+        "pick_diff": 0.117,
+        "ban_diff": 0.424,
+        "score": 8.81,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Swain": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "スウェイン",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 52.398500000000006,
+        "pickrate": 1.6716000000000002,
+        "banrate": 10.4036,
+        "win_diff": 3.258,
+        "pick_diff": -0.923,
+        "ban_diff": -0.345,
+        "score": 3.89,
+        "trend": "win↑ pick↓ ban↓"
+      }
+    ]
+  },
+  "Zed": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ゼド",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 56.6952,
+        "pickrate": 1.4433,
+        "banrate": 3.8899999999999997,
+        "win_diff": 6.062,
+        "pick_diff": 0.002,
+        "ban_diff": 0.466,
+        "score": 6.3,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ゼド",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 51.7234,
+        "pickrate": 4.3239,
+        "banrate": 3.0220000000000002,
+        "win_diff": 2.165,
+        "pick_diff": 0.167,
+        "ban_diff": 0.093,
+        "score": 6.89,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Vayne": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ヴェイン",
+        "lane": "TOP",
+        "rank": "Emerald",
+        "winrate": 54.93130000000001,
+        "pickrate": 1.6469,
+        "banrate": 11.1993,
+        "win_diff": 3.445,
+        "pick_diff": 0.147,
+        "ban_diff": -0.278,
+        "score": 3.66,
+        "trend": "win↑ pick↑ ban↓"
+      },
+      {
+        "name_ja": "ヴェイン",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 48.6398,
+        "pickrate": 1.7801,
+        "banrate": 3.8808000000000002,
+        "win_diff": -2.956,
+        "pick_diff": -0.032,
+        "ban_diff": -0.011,
+        "score": 8.93,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Jax": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ジャックス",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 47.0806,
+        "pickrate": 2.2185,
+        "banrate": 1.9615,
+        "win_diff": -2.634,
+        "pick_diff": -0.269,
+        "ban_diff": -0.038,
+        "score": 2.79,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Rakan": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ラカン",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 55.2403,
+        "pickrate": 2.6090999999999998,
+        "banrate": 0.9026,
+        "win_diff": 4.917,
+        "pick_diff": 0.103,
+        "ban_diff": -0.091,
+        "score": 5.01,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Yasuo": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ヤスオ",
+        "lane": "TOP",
+        "rank": "Emerald",
+        "winrate": 45.5799,
+        "pickrate": 2.5351,
+        "banrate": 14.9392,
+        "win_diff": -2.279,
+        "pick_diff": -0.163,
+        "ban_diff": 0.395,
+        "score": 2.56,
         "trend": "win↓ pick↓ ban↑"
+      }
+    ]
+  },
+  "Vex": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ヴェックス",
+        "lane": "MID",
+        "rank": "Legendary_rank",
+        "winrate": 49.092,
+        "pickrate": 1.8846999999999998,
+        "banrate": 0.308,
+        "win_diff": -3.515,
+        "pick_diff": -0.051,
+        "ban_diff": -0.045,
+        "score": 3.56,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Kalista": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "カリスタ",
+        "lane": "ADC",
+        "rank": "Emerald",
+        "winrate": 49.093900000000005,
+        "pickrate": 7.6011999999999995,
+        "banrate": 13.0806,
+        "win_diff": -2.789,
+        "pick_diff": 0.118,
+        "ban_diff": -0.387,
+        "score": 3.04,
+        "trend": "win↓ pick↑ ban↓"
+      },
+      {
+        "name_ja": "カリスタ",
+        "lane": "ADC",
+        "rank": "Legendary_rank",
+        "winrate": 45.7317,
+        "pickrate": 2.7096999999999998,
+        "banrate": 3.2679,
+        "win_diff": -3.884,
+        "pick_diff": 0.026,
+        "ban_diff": -0.329,
+        "score": 4.06,
+        "trend": "win↓ pick↑ ban↓"
+      }
+    ]
+  },
+  "Malphite": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "マルファイト",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 47.811,
+        "pickrate": 8.5901,
+        "banrate": 32.4664,
+        "win_diff": -2.782,
+        "pick_diff": -0.391,
+        "ban_diff": -0.854,
+        "score": 10.21,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Karma": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "カルマ",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 55.6098,
+        "pickrate": 2.1073999999999997,
+        "banrate": 0.549,
+        "win_diff": 3.522,
+        "pick_diff": -0.029,
+        "ban_diff": 0.058,
+        "score": 3.57,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "カルマ",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 52.8526,
+        "pickrate": 4.7928,
+        "banrate": 0.5054000000000001,
+        "win_diff": 2.515,
+        "pick_diff": 0.073,
+        "ban_diff": 0.016,
+        "score": 7.68,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Lissandra": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "リサンドラ",
+        "lane": "SUP",
+        "rank": "Legendary_rank",
+        "winrate": 56.238699999999994,
+        "pickrate": 1.3053000000000001,
+        "banrate": 13.7491,
+        "win_diff": 3.21,
+        "pick_diff": -0.001,
+        "ban_diff": 0.617,
+        "score": 3.52,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Missfortune": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ミス・フォーチュン",
+        "lane": "ADC",
+        "rank": "Diamond",
+        "winrate": 47.515299999999996,
+        "pickrate": 15.0034,
+        "banrate": 1.8551000000000002,
+        "win_diff": -2.313,
+        "pick_diff": -0.119,
+        "ban_diff": -0.158,
+        "score": 14.71,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ミス・フォーチュン",
+        "lane": "ADC",
+        "rank": "Master",
+        "winrate": 47.3389,
+        "pickrate": 14.822099999999999,
+        "banrate": 1.8127,
+        "win_diff": -2.479,
+        "pick_diff": -0.14,
+        "ban_diff": -0.16,
+        "score": 21.03,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ミス・フォーチュン",
+        "lane": "ADC",
+        "rank": "Challenger",
+        "winrate": 46.547,
+        "pickrate": 12.3567,
+        "banrate": 1.1111,
+        "win_diff": -3.022,
+        "pick_diff": -0.797,
+        "ban_diff": -0.271,
+        "score": 10.67,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Mordekaiser": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "モルデカイザー",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 52.0787,
+        "pickrate": 9.5382,
+        "banrate": 33.5088,
+        "win_diff": 2.605,
+        "pick_diff": 0.163,
+        "ban_diff": -1.152,
+        "score": 3.26,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Yunara": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ユナラ",
+        "lane": "ADC",
+        "rank": "Emerald",
+        "winrate": 53.081,
+        "pickrate": 8.908900000000001,
+        "banrate": 6.1126,
+        "win_diff": 2.474,
+        "pick_diff": -1.619,
+        "ban_diff": -0.379,
+        "score": 3.47,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ユナラ",
+        "lane": "ADC",
+        "rank": "Challenger",
+        "winrate": 52.2761,
+        "pickrate": 6.598999999999999,
+        "banrate": 3.1904000000000003,
+        "win_diff": 2.662,
+        "pick_diff": -1.107,
+        "ban_diff": -0.384,
+        "score": 10.22,
+        "trend": "win↑ pick↓ ban↓"
+      }
+    ]
+  },
+  "Hecarim": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ヘカリム",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 48.192800000000005,
+        "pickrate": 1.8772,
+        "banrate": 0.6126999999999999,
+        "win_diff": 2.89,
+        "pick_diff": -0.065,
+        "ban_diff": -0.038,
+        "score": 2.94,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ヘカリム",
+        "lane": "JG",
+        "rank": "Diamond",
+        "winrate": 50.3121,
+        "pickrate": 2.0498,
+        "banrate": 0.9412999999999999,
+        "win_diff": 2.619,
+        "pick_diff": 0.131,
+        "ban_diff": 0.079,
+        "score": 16.34,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ヘカリム",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 50.9053,
+        "pickrate": 2.0576,
+        "banrate": 0.9653,
+        "win_diff": 2.776,
+        "pick_diff": 0.131,
+        "ban_diff": 0.083,
+        "score": 23.06,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ヘカリム",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 51.8784,
+        "pickrate": 2.3078000000000003,
+        "banrate": 1.2242,
+        "win_diff": 3.44,
+        "pick_diff": 0.202,
+        "ban_diff": 0.128,
+        "score": 10.82,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Ksante": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "カ・サンテ",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 53.6417,
+        "pickrate": 7.997999999999999,
+        "banrate": 23.776600000000002,
+        "win_diff": 2.194,
+        "pick_diff": 0.481,
+        "ban_diff": 2.144,
+        "score": 10.52,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Lulu": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ルル",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 53.4343,
+        "pickrate": 5.5678,
+        "banrate": 5.4999,
+        "win_diff": 2.28,
+        "pick_diff": -1.455,
+        "ban_diff": -0.442,
+        "score": 3.23,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ルル",
+        "lane": "SUP",
+        "rank": "Diamond",
+        "winrate": 52.360600000000005,
+        "pickrate": 8.777,
+        "banrate": 13.098099999999999,
+        "win_diff": 2.214,
+        "pick_diff": -1.11,
+        "ban_diff": -0.02,
+        "score": 16.67,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ルル",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 52.428200000000004,
+        "pickrate": 9.0348,
+        "banrate": 13.630600000000001,
+        "win_diff": 2.367,
+        "pick_diff": -1.09,
+        "ban_diff": -0.002,
+        "score": 23.3,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ルル",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 53.0752,
+        "pickrate": 11.470600000000001,
+        "banrate": 18.428800000000003,
+        "win_diff": 2.883,
+        "pick_diff": -0.682,
+        "ban_diff": 0.602,
+        "score": 10.57,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Janna": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ジャンナ",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 52.7501,
+        "pickrate": 1.9822,
+        "banrate": 0.1656,
+        "win_diff": 2.149,
+        "pick_diff": -0.032,
+        "ban_diff": -0.04,
+        "score": 6.56,
+        "trend": "win↑ pick↓ ban↓"
+      }
+    ]
+  },
+  "Nasus": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ナサス",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 51.986200000000004,
+        "pickrate": 1.1905000000000001,
+        "banrate": 4.737100000000001,
+        "win_diff": -3.569,
+        "pick_diff": 0.041,
+        "ban_diff": -0.394,
+        "score": 3.79,
+        "trend": "win↓ pick↑ ban↓"
+      }
+    ]
+  },
+  "Rell": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "レル",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 52.045300000000005,
+        "pickrate": 4.7248,
+        "banrate": 1.8443,
+        "win_diff": -3.486,
+        "pick_diff": 2.856,
+        "ban_diff": 0.559,
+        "score": 5.19,
+        "trend": "win↓ pick↑ ban↑"
+      }
+    ]
+  },
+  "Olaf": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "オラフ",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 47.3054,
+        "pickrate": 1.3734,
+        "banrate": 2.0827999999999998,
+        "win_diff": -3.2,
+        "pick_diff": -0.232,
+        "ban_diff": 0.029,
+        "score": 3.33,
+        "trend": "win↓ pick↓ ban↑"
+      },
+      {
+        "name_ja": "オラフ",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 49.5583,
+        "pickrate": 1.336,
+        "banrate": 1.9886000000000001,
+        "win_diff": -3.506,
+        "pick_diff": -0.086,
+        "ban_diff": 0.15,
+        "score": 3.62,
+        "trend": "win↓ pick↓ ban↑"
+      }
+    ]
+  },
+  "Masteryi": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "マスター・イー",
+        "lane": "JG",
+        "rank": "Diamond",
+        "winrate": 44.2444,
+        "pickrate": 10.3269,
+        "banrate": 39.5766,
+        "win_diff": -2.076,
+        "pick_diff": 0.655,
+        "ban_diff": -0.919,
+        "score": 17.18,
+        "trend": "win↓ pick↑ ban↓"
+      },
+      {
+        "name_ja": "マスター・イー",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 43.7835,
+        "pickrate": 10.0264,
+        "banrate": 39.0969,
+        "win_diff": -2.317,
+        "pick_diff": 0.709,
+        "ban_diff": -0.957,
+        "score": 25.2,
+        "trend": "win↓ pick↑ ban↓"
+      },
+      {
+        "name_ja": "マスター・イー",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 42.3026,
+        "pickrate": 8.6867,
+        "banrate": 33.0655,
+        "win_diff": -3.148,
+        "pick_diff": 0.665,
+        "ban_diff": -1.399,
+        "score": 12.54,
+        "trend": "win↓ pick↑ ban↓"
+      }
+    ]
+  },
+  "Riven": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "リヴェン",
+        "lane": "JG",
+        "rank": "Diamond",
+        "winrate": 48.9587,
+        "pickrate": 1.138,
+        "banrate": 0.37789999999999996,
+        "win_diff": 2.948,
+        "pick_diff": -0.001,
+        "ban_diff": 0.015,
+        "score": 17.74,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "リヴェン",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 48.9562,
+        "pickrate": 1.1135000000000002,
+        "banrate": 0.3135,
+        "win_diff": 2.92,
+        "pick_diff": -0.014,
+        "ban_diff": 0.016,
+        "score": 23.48,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "リヴェン",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 50.16159999999999,
+        "pickrate": 1.2561,
+        "banrate": 0.25279999999999997,
+        "win_diff": 3.694,
+        "pick_diff": -0.058,
+        "ban_diff": 0.03,
+        "score": 11.21,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Xinzhao": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "シン・ジャオ",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 46.6409,
+        "pickrate": 8.5079,
+        "banrate": 2.4282000000000004,
+        "win_diff": -3.459,
+        "pick_diff": -1.657,
+        "ban_diff": -0.11,
+        "score": 4.34,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Sion": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "サイオン",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 50.9602,
+        "pickrate": 2.5197000000000003,
+        "banrate": 0.1204,
+        "win_diff": 3.003,
+        "pick_diff": 0.049,
+        "ban_diff": -0.042,
+        "score": 3.05,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Seraphine": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "セラフィーン",
+        "lane": "SUP",
+        "rank": "Legendary_rank",
+        "winrate": 51.824099999999994,
+        "pickrate": 7.731300000000001,
+        "banrate": 0.5452,
+        "win_diff": 2.962,
+        "pick_diff": 1.685,
+        "ban_diff": 0.045,
+        "score": 3.83,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Kassadin": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "カサディン",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 48.4912,
+        "pickrate": 1.9758999999999998,
+        "banrate": 0.2652,
+        "win_diff": -4.986,
+        "pick_diff": 0.751,
+        "ban_diff": 0.042,
+        "score": 5.38,
+        "trend": "win↓ pick↑ ban↑"
+      }
+    ]
+  },
+  "Rengar": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "レンガー",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 52.096900000000005,
+        "pickrate": 2.2061,
+        "banrate": 3.2465,
+        "win_diff": 2.443,
+        "pick_diff": 0.446,
+        "ban_diff": 0.272,
+        "score": 2.8,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "レンガー",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 50.2004,
+        "pickrate": 1.9529,
+        "banrate": 1.4275,
+        "win_diff": 2.764,
+        "pick_diff": 0.158,
+        "ban_diff": 0.005,
+        "score": 8.54,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Akali": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "アカリ",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 50.708200000000005,
+        "pickrate": 1.2498,
+        "banrate": 4.6747,
+        "win_diff": 3.216,
+        "pick_diff": 0.129,
+        "ban_diff": 0.001,
+        "score": 3.28,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Poppy": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ポッピー",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 50.9814,
+        "pickrate": 1.6249,
+        "banrate": 0.2372,
+        "win_diff": 2.961,
+        "pick_diff": 0.035,
+        "ban_diff": 0.002,
+        "score": 8.94,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Zyra": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ザイラ",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 44.3299,
+        "pickrate": 1.9944,
+        "banrate": 29.5804,
+        "win_diff": -5.821,
+        "pick_diff": -0.027,
+        "ban_diff": -0.143,
+        "score": 5.91,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ザイラ",
+        "lane": "MID",
+        "rank": "Diamond",
+        "winrate": 50.47430000000001,
+        "pickrate": 2.5752,
+        "banrate": 37.8529,
+        "win_diff": -2.177,
+        "pick_diff": -0.184,
+        "ban_diff": -0.197,
+        "score": 14.2,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ザイラ",
+        "lane": "MID",
+        "rank": "Master",
+        "winrate": 50.393100000000004,
+        "pickrate": 2.6121,
+        "banrate": 37.8221,
+        "win_diff": -2.099,
+        "pick_diff": -0.183,
+        "ban_diff": -0.276,
+        "score": 18.63,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ザイラ",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 49.7314,
+        "pickrate": 2.6453,
+        "banrate": 32.9249,
+        "win_diff": -2.101,
+        "pick_diff": -0.168,
+        "ban_diff": -0.744,
+        "score": 7.67,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ザイラ",
+        "lane": "MID",
+        "rank": "Legendary_rank",
+        "winrate": 49.743300000000005,
+        "pickrate": 1.8387,
+        "banrate": 19.314799999999998,
+        "win_diff": -2.659,
+        "pick_diff": -0.214,
+        "ban_diff": 0.501,
+        "score": 3.02,
+        "trend": "win↓ pick↓ ban↑"
+      }
+    ]
+  },
+  "Reksai": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "レク＝サイ",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 53.824000000000005,
+        "pickrate": 4.2745,
+        "banrate": 3.0141999999999998,
+        "win_diff": 2.735,
+        "pick_diff": -0.099,
+        "ban_diff": -0.25,
+        "score": 2.91,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "レク＝サイ",
+        "lane": "JG",
+        "rank": "Diamond",
+        "winrate": 55.1525,
+        "pickrate": 4.5968,
+        "banrate": 10.9768,
+        "win_diff": 3.524,
+        "pick_diff": -0.321,
+        "ban_diff": 0.572,
+        "score": 23.82,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "レク＝サイ",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 55.41629999999999,
+        "pickrate": 4.5868,
+        "banrate": 11.5646,
+        "win_diff": 3.754,
+        "pick_diff": -0.333,
+        "ban_diff": 0.627,
+        "score": 33.88,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "レク＝サイ",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 56.0661,
+        "pickrate": 5.1433,
+        "banrate": 14.8948,
+        "win_diff": 4.906,
+        "pick_diff": -0.195,
+        "ban_diff": 1.469,
+        "score": 17.21,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Nidalee": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ニダリー",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 51.734100000000005,
+        "pickrate": 2.1342,
+        "banrate": 1.649,
+        "win_diff": 3.28,
+        "pick_diff": 0.101,
+        "ban_diff": 0.149,
+        "score": 3.4,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ニダリー",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 54.829899999999995,
+        "pickrate": 2.4374,
+        "banrate": 4.0221,
+        "win_diff": 3.626,
+        "pick_diff": 0.072,
+        "ban_diff": 0.311,
+        "score": 11.45,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Teemo": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ティーモ",
+        "lane": "TOP",
+        "rank": "Diamond",
+        "winrate": 50.334900000000005,
+        "pickrate": 5.2962,
+        "banrate": 27.106400000000004,
+        "win_diff": -2.492,
+        "pick_diff": -0.06,
+        "ban_diff": -0.064,
+        "score": 15.32,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ティーモ",
+        "lane": "MID",
+        "rank": "Master",
+        "winrate": 50.3003,
+        "pickrate": 2.2263,
+        "banrate": 26.509700000000002,
+        "win_diff": -2.048,
+        "pick_diff": -0.066,
+        "ban_diff": -0.099,
+        "score": 17.04,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ティーモ",
+        "lane": "TOP",
+        "rank": "Master",
+        "winrate": 50.1071,
+        "pickrate": 5.2771,
+        "banrate": 26.509700000000002,
+        "win_diff": -2.685,
+        "pick_diff": -0.099,
+        "ban_diff": -0.099,
+        "score": 22.27,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ティーモ",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 49.802600000000005,
+        "pickrate": 2.3499,
+        "banrate": 21.4804,
+        "win_diff": -2.254,
+        "pick_diff": -0.088,
+        "ban_diff": -1.069,
+        "score": 8.5,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ティーモ",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 49.2847,
+        "pickrate": 5.128,
+        "banrate": 21.4804,
+        "win_diff": -3.49,
+        "pick_diff": -0.061,
+        "ban_diff": -1.069,
+        "score": 12.16,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Zilean": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ジリアン",
+        "lane": "SUP",
+        "rank": "Diamond",
+        "winrate": 51.6793,
+        "pickrate": 1.0172999999999999,
+        "banrate": 0.8347,
+        "win_diff": 2.605,
+        "pick_diff": -0.199,
+        "ban_diff": 0.06,
+        "score": 16.41,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "ジリアン",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 51.6504,
+        "pickrate": 1.0418,
+        "banrate": 0.8366,
+        "win_diff": 2.33,
+        "pick_diff": -0.152,
+        "ban_diff": 0.074,
+        "score": 19.55,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "ジリアン",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 52.94990000000001,
+        "pickrate": 1.1697000000000002,
+        "banrate": 0.9292999999999999,
+        "win_diff": 3.642,
+        "pick_diff": -0.147,
+        "ban_diff": 0.143,
+        "score": 11.36,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Irelia": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "イレリア",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 48.2379,
+        "pickrate": 1.8669000000000002,
+        "banrate": 1.6284,
+        "win_diff": 3.153,
+        "pick_diff": 0.073,
+        "ban_diff": -0.058,
+        "score": 3.22,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Fizz": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "フィズ",
+        "lane": "MID",
+        "rank": "Legendary_rank",
+        "winrate": 51.523300000000006,
+        "pickrate": 2.6342,
+        "banrate": 1.2711000000000001,
+        "win_diff": 2.639,
+        "pick_diff": -0.552,
+        "ban_diff": -0.34,
+        "score": 3.09,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "フィズ",
+        "lane": "JG",
+        "rank": "Legendary_rank",
+        "winrate": 47.654,
+        "pickrate": 2.0877,
+        "banrate": 1.2711000000000001,
+        "win_diff": -2.955,
+        "pick_diff": -1.774,
+        "ban_diff": -0.34,
+        "score": 4.01,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Katarina": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "カタリナ",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 50.6868,
+        "pickrate": 1.4968000000000001,
+        "banrate": 1.54,
+        "win_diff": 2.77,
+        "pick_diff": 0.037,
+        "ban_diff": 0.02,
+        "score": 2.8,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Nami": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ナミ",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 54.4444,
+        "pickrate": 2.7757,
+        "banrate": 0.5839,
+        "win_diff": 4.478,
+        "pick_diff": -0.194,
+        "ban_diff": 0.006,
+        "score": 4.58,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "ナミ",
+        "lane": "SUP",
+        "rank": "Diamond",
+        "winrate": 52.541000000000004,
+        "pickrate": 3.9539,
+        "banrate": 0.1391,
+        "win_diff": 2.308,
+        "pick_diff": 0.017,
+        "ban_diff": 0.017,
+        "score": 13.95,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ナミ",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 52.5718,
+        "pickrate": 4.064,
+        "banrate": 0.12310000000000001,
+        "win_diff": 2.308,
+        "pick_diff": 0.024,
+        "ban_diff": 0.014,
+        "score": 18.62,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ナミ",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 53.2691,
+        "pickrate": 5.0247,
+        "banrate": 0.1067,
+        "win_diff": 3.336,
+        "pick_diff": 0.106,
+        "ban_diff": 0.026,
+        "score": 10.21,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Velkoz": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ヴェル＝コズ",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 47.001,
+        "pickrate": 2.091,
+        "banrate": 0.6847,
+        "win_diff": -2.684,
+        "pick_diff": -0.161,
+        "ban_diff": 0.005,
+        "score": 2.77,
+        "trend": "win↓ pick↓ ban↑"
+      },
+      {
+        "name_ja": "ヴェル＝コズ",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 49.5345,
+        "pickrate": 1.1041,
+        "banrate": 0.6847,
+        "win_diff": -4.576,
+        "pick_diff": 0.044,
+        "ban_diff": 0.005,
+        "score": 4.6,
+        "trend": "win↓ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ヴェル＝コズ",
+        "lane": "SUP",
+        "rank": "Legendary_rank",
+        "winrate": 47.2603,
+        "pickrate": 1.0338,
+        "banrate": 0.157,
+        "win_diff": -4.322,
+        "pick_diff": -0.054,
+        "ban_diff": -0.021,
+        "score": 4.36,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Milio": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ミリオ",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 56.6387,
+        "pickrate": 1.2233,
+        "banrate": 0.9458,
+        "win_diff": 11.008,
+        "pick_diff": -0.509,
+        "ban_diff": 0.01,
+        "score": 11.27,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "ミリオ",
+        "lane": "SUP",
+        "rank": "Diamond",
+        "winrate": 51.166999999999994,
+        "pickrate": 2.9964999999999997,
+        "banrate": 2.6644,
+        "win_diff": 3.613,
+        "pick_diff": 0.863,
+        "ban_diff": 0.358,
+        "score": 25.34,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ミリオ",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 51.0811,
+        "pickrate": 3.1365999999999996,
+        "banrate": 2.8112000000000004,
+        "win_diff": 3.69,
+        "pick_diff": 0.898,
+        "ban_diff": 0.386,
+        "score": 34.66,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ミリオ",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 51.364399999999996,
+        "pickrate": 4.3778,
+        "banrate": 4.160699999999999,
+        "win_diff": 3.866,
+        "pick_diff": 1.179,
+        "ban_diff": 0.634,
+        "score": 14.32,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Taliyah": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "タリヤ",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 52.4126,
+        "pickrate": 1.2357,
+        "banrate": 0.5963,
+        "win_diff": 2.668,
+        "pick_diff": 0.046,
+        "ban_diff": 0.035,
+        "score": 2.71,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Pyke": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "パイク",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 46.9352,
+        "pickrate": 4.696,
+        "banrate": 4.5912,
+        "win_diff": -2.524,
+        "pick_diff": 0.011,
+        "ban_diff": 0.21,
+        "score": 2.63,
+        "trend": "win↓ pick↑ ban↑"
+      }
+    ]
+  },
+  "Kogmaw": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "コグ＝マウ",
+        "lane": "ADC",
+        "rank": "Emerald",
+        "winrate": 51.3433,
+        "pickrate": 1.3776,
+        "banrate": 0.294,
+        "win_diff": 2.058,
+        "pick_diff": -0.042,
+        "ban_diff": -0.03,
+        "score": 2.09,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "コグ＝マウ",
+        "lane": "ADC",
+        "rank": "Legendary_rank",
+        "winrate": 50.705299999999994,
+        "pickrate": 1.5897000000000001,
+        "banrate": 0.0531,
+        "win_diff": 2.598,
+        "pick_diff": 0.014,
+        "ban_diff": -0.006,
+        "score": 2.61,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Urgot": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "アーゴット",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 46.5211,
+        "pickrate": 3.2131,
+        "banrate": 1.3382,
+        "win_diff": -2.224,
+        "pick_diff": -0.269,
+        "ban_diff": -0.281,
+        "score": 7.5,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Morgana": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "モルガナ",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 52.0833,
+        "pickrate": 3.2568,
+        "banrate": 30.1663,
+        "win_diff": 2.703,
+        "pick_diff": -0.175,
+        "ban_diff": 0.769,
+        "score": 3.18,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "モルガナ",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 49.4936,
+        "pickrate": 4.7812,
+        "banrate": 44.4622,
+        "win_diff": -2.571,
+        "pick_diff": -0.53,
+        "ban_diff": 0.034,
+        "score": 8.56,
+        "trend": "win↓ pick↓ ban↑"
+      }
+    ]
+  },
+  "Veigar": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ベイガー",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 48.0315,
+        "pickrate": 6.2668,
+        "banrate": 21.7797,
+        "win_diff": 2.334,
+        "pick_diff": 0.189,
+        "ban_diff": -0.331,
+        "score": 2.59,
+        "trend": "win↑ pick↑ ban↓"
+      },
+      {
+        "name_ja": "ベイガー",
+        "lane": "SUP",
+        "rank": "Diamond",
+        "winrate": 45.6475,
+        "pickrate": 3.6512000000000002,
+        "banrate": 16.293499999999998,
+        "win_diff": -2.391,
+        "pick_diff": -0.088,
+        "ban_diff": -0.267,
+        "score": 15.41,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ベイガー",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 45.4478,
+        "pickrate": 3.4570999999999996,
+        "banrate": 15.6267,
+        "win_diff": -2.624,
+        "pick_diff": -0.119,
+        "ban_diff": -0.215,
+        "score": 22.33,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ベイガー",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 48.3104,
+        "pickrate": 9.2156,
+        "banrate": 10.5137,
+        "win_diff": -2.553,
+        "pick_diff": -0.7,
+        "ban_diff": -0.974,
+        "score": 10.17,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ベイガー",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 44.1672,
+        "pickrate": 2.4979999999999998,
+        "banrate": 10.5137,
+        "win_diff": -3.302,
+        "pick_diff": -0.344,
+        "ban_diff": -0.974,
+        "score": 11.88,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ベイガー",
+        "lane": "MID",
+        "rank": "Legendary_rank",
+        "winrate": 48.1157,
+        "pickrate": 6.325799999999999,
+        "banrate": 5.6342,
+        "win_diff": -2.397,
+        "pick_diff": -0.613,
+        "ban_diff": 0.034,
+        "score": 2.72,
+        "trend": "win↓ pick↓ ban↑"
+      }
+    ]
+  },
+  "Lillia": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "リリア",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 57.6832,
+        "pickrate": 1.7394,
+        "banrate": 0.8593999999999999,
+        "win_diff": 3.466,
+        "pick_diff": 0.057,
+        "ban_diff": 0.052,
+        "score": 3.52,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "リリア",
+        "lane": "JG",
+        "rank": "Diamond",
+        "winrate": 53.7474,
+        "pickrate": 2.4015999999999997,
+        "banrate": 0.7878,
+        "win_diff": 2.664,
+        "pick_diff": 0.052,
+        "ban_diff": 0.001,
+        "score": 16.14,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "リリア",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 53.8296,
+        "pickrate": 2.4361,
+        "banrate": 0.7804,
+        "win_diff": 2.807,
+        "pick_diff": 0.049,
+        "ban_diff": -0.009,
+        "score": 22.69,
+        "trend": "win↑ pick↑ ban↓"
+      },
+      {
+        "name_ja": "リリア",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 53.799600000000005,
+        "pickrate": 2.6366,
+        "banrate": 0.8132999999999999,
+        "win_diff": 3.078,
+        "pick_diff": 0.071,
+        "ban_diff": 0.004,
+        "score": 9.35,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Shen": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "シェン",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 53.4911,
+        "pickrate": 1.9945000000000002,
+        "banrate": 0.9169999999999999,
+        "win_diff": 2.048,
+        "pick_diff": -0.112,
+        "ban_diff": 0.036,
+        "score": 2.12,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Lux": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ラックス",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 46.838499999999996,
+        "pickrate": 7.739,
+        "banrate": 24.1216,
+        "win_diff": -2.229,
+        "pick_diff": 0.132,
+        "ban_diff": -0.353,
+        "score": 2.47,
+        "trend": "win↓ pick↑ ban↓"
+      },
+      {
+        "name_ja": "ラックス",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 46.0384,
+        "pickrate": 5.215,
+        "banrate": 12.279900000000001,
+        "win_diff": -2.185,
+        "pick_diff": -0.17,
+        "ban_diff": -0.63,
+        "score": 7.75,
+        "trend": "win↓ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ラックス",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 47.8853,
+        "pickrate": 8.2546,
+        "banrate": 12.279900000000001,
+        "win_diff": -2.796,
+        "pick_diff": -0.468,
+        "ban_diff": -0.63,
+        "score": 10.03,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Zeri": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ゼリ",
+        "lane": "ADC",
+        "rank": "Diamond",
+        "winrate": 52.1874,
+        "pickrate": 1.1267,
+        "banrate": 0.0214,
+        "win_diff": 2.677,
+        "pick_diff": 0.055,
+        "ban_diff": 0.003,
+        "score": 16.24,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ゼリ",
+        "lane": "ADC",
+        "rank": "Master",
+        "winrate": 52.51240000000001,
+        "pickrate": 1.1248,
+        "banrate": 0.017499999999999998,
+        "win_diff": 2.627,
+        "pick_diff": 0.052,
+        "ban_diff": 0.003,
+        "score": 21.23,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ゼリ",
+        "lane": "ADC",
+        "rank": "Challenger",
+        "winrate": 52.640100000000004,
+        "pickrate": 1.2521,
+        "banrate": 0.018000000000000002,
+        "win_diff": 3.138,
+        "pick_diff": 0.138,
+        "ban_diff": 0.005,
+        "score": 9.63,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Corki": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "コーキ",
+        "lane": "ADC",
+        "rank": "Challenger",
+        "winrate": 52.8562,
+        "pickrate": 2.2892,
+        "banrate": 0.027,
+        "win_diff": 2.22,
+        "pick_diff": 0.206,
+        "ban_diff": -0.01,
+        "score": 6.99,
+        "trend": "win↑ pick↑ ban↓"
+      },
+      {
+        "name_ja": "コーキ",
+        "lane": "ADC",
+        "rank": "Legendary_rank",
+        "winrate": 51.83449999999999,
+        "pickrate": 3.0236,
+        "banrate": 0.029500000000000002,
+        "win_diff": 2.264,
+        "pick_diff": -0.049,
+        "ban_diff": -0.011,
+        "score": 2.29,
+        "trend": "win↑ pick↓ ban↓"
+      }
+    ]
+  },
+  "Vladimir": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ブラッドミア",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 54.31399999999999,
+        "pickrate": 2.9073,
+        "banrate": 2.0375,
+        "win_diff": 3.768,
+        "pick_diff": 0.866,
+        "ban_diff": -0.124,
+        "score": 4.26,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Zoe": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ゾーイ",
+        "lane": "MID",
+        "rank": "Challenger",
+        "winrate": 53.368300000000005,
+        "pickrate": 1.3817,
+        "banrate": 0.3039,
+        "win_diff": 4.236,
+        "pick_diff": 0.359,
+        "ban_diff": 0.08,
+        "score": 13.37,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Leona": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "レオナ",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 47.6905,
+        "pickrate": 9.1967,
+        "banrate": 6.5096,
+        "win_diff": -3.276,
+        "pick_diff": -0.768,
+        "ban_diff": -1.145,
+        "score": 12.7,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Drmundo": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ドクター・ムンド",
+        "lane": "JG",
+        "rank": "Emerald",
+        "winrate": 45.9233,
+        "pickrate": 1.7147,
+        "banrate": 4.5377,
+        "win_diff": -3.686,
+        "pick_diff": -0.1,
+        "ban_diff": 0.25,
+        "score": 3.86,
+        "trend": "win↓ pick↓ ban↑"
+      },
+      {
+        "name_ja": "ドクター・ムンド",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 46.8553,
+        "pickrate": 1.4246,
+        "banrate": 1.2744,
+        "win_diff": -3.003,
+        "pick_diff": 0.014,
+        "ban_diff": -0.269,
+        "score": 9.43,
+        "trend": "win↓ pick↑ ban↓"
+      }
+    ]
+  },
+  "Mel": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "メル",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 50.2632,
+        "pickrate": 4.6878,
+        "banrate": 11.6228,
+        "win_diff": 2.536,
+        "pick_diff": -0.486,
+        "ban_diff": -0.177,
+        "score": 2.87,
+        "trend": "win↑ pick↓ ban↓"
+      }
+    ]
+  },
+  "Tristana": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "トリスターナ",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 53.3074,
+        "pickrate": 1.0568,
+        "banrate": 0.7402,
+        "win_diff": 2.287,
+        "pick_diff": 0.04,
+        "ban_diff": -0.094,
+        "score": 2.35,
+        "trend": "win↑ pick↑ ban↓"
+      },
+      {
+        "name_ja": "トリスターナ",
+        "lane": "ADC",
+        "rank": "Challenger",
+        "winrate": 48.192299999999996,
+        "pickrate": 9.800699999999999,
+        "banrate": 0.2268,
+        "win_diff": -2.224,
+        "pick_diff": -0.177,
+        "ban_diff": -0.074,
+        "score": 7.05,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Aurora": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "オーロラ",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 54.7454,
+        "pickrate": 1.7763999999999998,
+        "banrate": 1.6818,
+        "win_diff": 2.827,
+        "pick_diff": 0.086,
+        "ban_diff": -0.135,
+        "score": 2.94,
+        "trend": "win↑ pick↑ ban↓"
+      }
+    ]
+  },
+  "Skarner": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "スカーナー",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 52.726099999999995,
+        "pickrate": 1.3561999999999999,
+        "banrate": 0.8064,
+        "win_diff": 2.749,
+        "pick_diff": 0.124,
+        "ban_diff": 0.066,
+        "score": 8.53,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Viego": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ヴィエゴ",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 49.4168,
+        "pickrate": 3.5486999999999997,
+        "banrate": 2.1635999999999997,
+        "win_diff": 2.293,
+        "pick_diff": -0.518,
+        "ban_diff": -0.119,
+        "score": 20.89,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "ヴィエゴ",
+        "lane": "JG",
+        "rank": "Challenger",
+        "winrate": 49.8009,
+        "pickrate": 3.2773999999999996,
+        "banrate": 1.6164999999999998,
+        "win_diff": 3.023,
+        "pick_diff": -0.359,
+        "ban_diff": 0.044,
+        "score": 9.68,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Ziggs": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ジグス",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 49.1147,
+        "pickrate": 7.083100000000001,
+        "banrate": 5.4917,
+        "win_diff": 2.088,
+        "pick_diff": 1.901,
+        "ban_diff": 0.636,
+        "score": 3.36,
+        "trend": "win↑ pick↑ ban↑"
+      }
+    ]
+  },
+  "Varus": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ヴァルス",
+        "lane": "ADC",
+        "rank": "Legendary_rank",
+        "winrate": 47.596500000000006,
+        "pickrate": 4.7384,
+        "banrate": 0.1794,
+        "win_diff": -2.092,
+        "pick_diff": -0.409,
+        "ban_diff": -0.047,
+        "score": 2.32,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Singed": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "シンジド",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 52.2801,
+        "pickrate": 1.4493,
+        "banrate": 0.5311,
+        "win_diff": 2.28,
+        "pick_diff": -0.028,
+        "ban_diff": 0.074,
+        "score": 2.33,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Syndra": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "シンドラ",
+        "lane": "MID",
+        "rank": "Emerald",
+        "winrate": 53.9415,
+        "pickrate": 4.147,
+        "banrate": 11.1828,
+        "win_diff": 2.418,
+        "pick_diff": -0.512,
+        "ban_diff": 0.618,
+        "score": 2.98,
+        "trend": "win↑ pick↓ ban↑"
+      }
+    ]
+  },
+  "Amumu": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "アムム",
+        "lane": "JG",
+        "rank": "Master",
+        "winrate": 54.4072,
+        "pickrate": 3.4028,
+        "banrate": 0.1087,
+        "win_diff": -2.058,
+        "pick_diff": -0.065,
+        "ban_diff": 0.019,
+        "score": 16.8,
+        "trend": "win↓ pick↓ ban↑"
+      },
+      {
+        "name_ja": "アムム",
+        "lane": "JG",
+        "rank": "Legendary_rank",
+        "winrate": 51.52369999999999,
+        "pickrate": 2.9434,
+        "banrate": 0.061399999999999996,
+        "win_diff": -4.523,
+        "pick_diff": 0.164,
+        "ban_diff": 0.005,
+        "score": 4.61,
+        "trend": "win↓ pick↑ ban↑"
+      }
+    ]
+  },
+  "Ornn": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "オーン",
+        "lane": "SUP",
+        "rank": "Emerald",
+        "winrate": 50.0,
+        "pickrate": 1.065,
+        "banrate": 0.8985,
+        "win_diff": 5.422,
+        "pick_diff": -1.123,
+        "ban_diff": 0.073,
+        "score": 6.02,
+        "trend": "win↑ pick↓ ban↑"
+      },
+      {
+        "name_ja": "オーン",
+        "lane": "SUP",
+        "rank": "Diamond",
+        "winrate": 52.8421,
+        "pickrate": 1.3991,
+        "banrate": 0.2191,
+        "win_diff": 4.036,
+        "pick_diff": -0.148,
+        "ban_diff": -0.009,
+        "score": 24.69,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "オーン",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 53.167699999999996,
+        "pickrate": 1.4098,
+        "banrate": 0.1906,
+        "win_diff": 4.131,
+        "pick_diff": -0.076,
+        "ban_diff": -0.008,
+        "score": 33.39,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "オーン",
+        "lane": "TOP",
+        "rank": "Challenger",
+        "winrate": 52.5257,
+        "pickrate": 1.8598,
+        "banrate": 0.13979999999999998,
+        "win_diff": 3.116,
+        "pick_diff": -0.07,
+        "ban_diff": -0.025,
+        "score": 9.49,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "オーン",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 52.7475,
+        "pickrate": 1.4089,
+        "banrate": 0.13979999999999998,
+        "win_diff": 3.717,
+        "pick_diff": -0.046,
+        "ban_diff": -0.025,
+        "score": 11.26,
+        "trend": "win↑ pick↓ ban↓"
+      },
+      {
+        "name_ja": "オーン",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 47.018,
+        "pickrate": 1.7017999999999998,
+        "banrate": 0.11800000000000001,
+        "win_diff": -2.031,
+        "pick_diff": -0.047,
+        "ban_diff": -0.008,
+        "score": 2.06,
+        "trend": "win↓ pick↓ ban↓"
+      }
+    ]
+  },
+  "Gnar": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ナー",
+        "lane": "TOP",
+        "rank": "Emerald",
+        "winrate": 53.5196,
+        "pickrate": 1.8402000000000003,
+        "banrate": 0.551,
+        "win_diff": 4.94,
+        "pick_diff": -1.156,
+        "ban_diff": -0.199,
+        "score": 5.62,
+        "trend": "win↑ pick↓ ban↓"
+      }
+    ]
+  },
+  "Rumble": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ランブル",
+        "lane": "TOP",
+        "rank": "Legendary_rank",
+        "winrate": 50.875899999999994,
+        "pickrate": 1.5495999999999999,
+        "banrate": 0.2301,
+        "win_diff": 3.933,
+        "pick_diff": -0.082,
+        "ban_diff": -0.019,
+        "score": 3.98,
+        "trend": "win↑ pick↓ ban↓"
+      }
+    ]
+  },
+  "Yuumi": {
+    "patch_name": "ワイルドリフト パッチノート 7.3i",
+    "updatetime": "2026/12/28",
+    "diff_data": [
+      {
+        "name_ja": "ユーミ",
+        "lane": "SUP",
+        "rank": "Master",
+        "winrate": 49.2037,
+        "pickrate": 8.0567,
+        "banrate": 34.428599999999996,
+        "win_diff": 2.031,
+        "pick_diff": 0.572,
+        "ban_diff": 1.791,
+        "score": 25.7,
+        "trend": "win↑ pick↑ ban↑"
+      },
+      {
+        "name_ja": "ユーミ",
+        "lane": "SUP",
+        "rank": "Challenger",
+        "winrate": 49.6874,
+        "pickrate": 9.692,
+        "banrate": 41.9262,
+        "win_diff": 2.305,
+        "pick_diff": 0.758,
+        "ban_diff": 3.011,
+        "score": 12.57,
+        "trend": "win↑ pick↑ ban↑"
       }
     ]
   }
